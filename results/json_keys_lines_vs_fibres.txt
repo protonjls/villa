@@ -1,0 +1,7 @@
+slice lines (51 files, folder PHerc0332_vcslices.volpkg.json): key sets 1
+  keys: adjacent_branches, branches, control_points, coordinate_base_shape_zyx, filename, generation, hv_classification, line_points, optimization_mode, sequence, started_at, tags, type, username, uuid, version, width_gap_fraction
+  optimization_mode values: {'lasagna'}  coordinates values: {'null'}
+manual fibre fibers/manual/hub_fibers_266/dj_20260810T113807458_000001.json:
+  keys: adjacent_branches, branches, control_point_ids, control_points, coordinate_base_shape_zyx, coordinates, filename, generation, hv_classification, line_points, model_only, name, next_control_point_id, optimization_mode, sequence, started_at, tags, type, username, uuid, version, width, width_gap_fraction
+  optimization_mode: native_fiber_trace3d  coordinates: {"scale_factor": 1, "volume_uuid": "20251211183505"}  coordinate_base_shape_zyx: [33592, 15762, 15762]
+sampled manual fibre files (every 13th of the 266 listed in fibers/manual/hub_fibers_266/, 20 files): coordinates.volume_uuid 20251211183505 and optimization_mode native_fiber_trace3d in 20 of 20 (coordinate_base_shape_zyx [33592, 15762, 15762] in 15, absent in 5)

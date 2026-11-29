@@ -43,12 +43,23 @@ fit-frame voxels; x and y are zarr axes.
    (L2), correlation 0.79 with z and -0.03 with the file sequence number; the two tracing series (001001-001021 and
    001022-001051, each descending in z) give ty within 0.45 voxels of each other at equal z on 10 of 11 line pairs
    (`results/line_offsets_vs_z_seq.txt`).
-6. **Cause not found.** Every line file records `coordinate_base_shape_zyx [33592, 15762, 15762]`. That is twice
+6. **Only the slice lines are off; the manual fibres the fit uses are not.** The same CT measurement at the kit's
+   manual fibres (`fibers/manual/hub_fibers_266`: the 266 hub fibres the reference fit uses, 22 of them held out;
+   232 with enough points) gives
+   t = (+0.35, +0.31), per-fibre median (0.00, +0.02), ty < 0 on 82 of 188 fibres; there the +2 voxel known-answer
+   shift reads -1.89 (`results/manual_fibres_vs_ct.txt`). At the lines' control points alone (no interpolated
+   points) it gives t = (-0.56, -1.79), z slope +0.56 per 1000 z and ty < 0 on 51 of 51 lines, the same as at the
+   line points, so VC3D's interpolation between control points does not cause the offset
+   (`results/control_points_vs_ct.txt`).
+7. **Cause not found.** Every line file records `coordinate_base_shape_zyx [33592, 15762, 15762]`. That is twice
    the shape of level 1 of the public masked zarr (`[16796, 7881, 7881]`; level 0 is `[33592, 15761, 15761]`), so it
    fits tracing on level 1 of this same zarr and is not by itself a sign of another volume (`results/volume_shapes.txt`;
    corrected 2026-11-29, an earlier version of this README read it as one). At the line points, the published
    2.399 um -> 7.91 um registrations (`PHerc0332/transforms/`: r1, r2 and r2's start matrix) differ from each other by
    patterns unlike a uniform translation, so swapping one for another does not explain it either.
+   The line files also carry no `coordinates` block (`volume_uuid`, `scale_factor`) and have `optimization_mode`
+   `lasagna`; the 20 of 266 fibre files we sampled record `coordinates.volume_uuid` `20251211183505` and
+   `native_fiber_trace3d` (`results/json_keys_lines_vs_fibres.txt`).
 
 `figures/overlay_line001007.png` shows line 001007 on level-1 CT slices: at the top of the ring (left panel) the
 line as published (red) runs along the lower (+y) edge of the bright sheets or in the gap below them; moved by t
@@ -59,6 +70,9 @@ line as published (red) runs along the lower (+y) edge of the bright sheets or i
 - Absolute slice f025 on this kit reads about 0.03 low (f05 about 0.025 low) for these fits.
 - Differences between fits at the 0.002 level are not robust to it: the order of our six fits nearly reverses
   between the published lines and the moved lines (table above).
+- The fit inputs (manual fibres) agree with the CT, so it is the 51 lines that need correcting. Until the cause is
+  known, moving them by t is one candidate; a z-linear t(z) scores the same (M6 seed 1 f025 0.6032 against 0.6030,
+  `results/translate_M6_s1_Vb.txt`).
 - A loss or recipe change judged by removing the top/bottom dipole in residual maps would be chasing the ground
   truth's offset.
 
@@ -74,6 +88,6 @@ line as published (red) runs along the lower (+y) edge of the bright sheets or i
 ## Reproduce
 
 `scripts/` holds the scripts as run. `gt_align.py` (CT profiles at the line points), `gt_pred_align.py` (CT, known
-answer, m7 and Lasagna, standalone: numpy, scipy, numcodecs), `gt_shift.py` and `diag_slices.py` (scoring; they import
+answer, m7 and Lasagna, standalone: numpy, scipy, numcodecs; `--lines-dir` for any folder of fibre files, `--points control`), `gt_shift.py` and `diag_slices.py` (scoring; they import
 the kit's frozen scorer and a fit checkpoint), `gt_model_fit.py`, `map_translate.py`, `gt_overlay.py`,
 `gt_line_offsets.py` (analysis and figures). Each file's docstring gives its command line.

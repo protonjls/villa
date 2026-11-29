@@ -7,7 +7,7 @@ vector; const = radial bias, t = in-slice translation, L2 voxels) by least squar
 Sources: ct (masked 2.399 um zarr level 2), ct_kx2 (same, points moved +2 L2 vx in x: known answer tx - 2),
 m7tta (published m7 TTA probability, spiral dataset predictions/), m7th02 (open-data m7 L2 th0.2 surface zarr),
 lascos (Lasagna cos field, level 3 = L2 / 2).
-    python gt_pred_align.py DATA OUT_DIR [--sources ct,ct_kx2,m7tta,m7th02,lascos] [--threads 32] [--lines N]"""
+    python gt_pred_align.py DATA OUT_DIR [--sources ct,ct_kx2,m7tta,m7th02,lascos] [--threads 32] [--lines N] [--lines-dir DIR] [--points line|control]"""
 import glob, json, os, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
@@ -17,6 +17,8 @@ DATA, OUT = sys.argv[1:3]
 SRC = (sys.argv[sys.argv.index('--sources') + 1] if '--sources' in sys.argv else 'ct,ct_kx2,m7tta,m7th02,lascos').split(',')
 TH = int(sys.argv[sys.argv.index('--threads') + 1]) if '--threads' in sys.argv else 32
 NL = int(sys.argv[sys.argv.index('--lines') + 1]) if '--lines' in sys.argv else 0   # smoke test: first N lines only
+PTS = sys.argv[sys.argv.index('--points') + 1] if '--points' in sys.argv else 'line'   # line (line_points[::8]) | control
+LDIR = sys.argv[sys.argv.index('--lines-dir') + 1] if '--lines-dir' in sys.argv else f'{DATA}/slice_lines/PHerc0332_vcslices.volpkg.json'  # any folder of VC3D fiber JSONs
 os.makedirs(OUT, exist_ok=True)
 S3 = 'https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0332'
 DL = 'https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505'
@@ -32,9 +34,13 @@ R = 16; offs = np.arange(-R, R + 1, dtype=float)
 u = json.load(open(f'{DATA}/umbilicus/umbilicus.json'))['control_points']
 uz = np.array([p['z'] for p in u]); o = np.argsort(uz); ux = np.array([p['x'] for p in u])[o]; uy = np.array([p['y'] for p in u])[o]; uz = uz[o]
 lines = []
-for f in sorted(glob.glob(f'{DATA}/slice_lines/PHerc0332_vcslices.volpkg.json/*.json')):
+for f in sorted(glob.glob(f'{LDIR}/*.json')):
     j = json.load(open(f))
-    L = np.array([p['position'] if isinstance(p, dict) else p for p in j['line_points']], float)[::8] / 4.0  # xyz L2
+    if PTS == 'control':                                          # control points only (all of them, no interpolated points)
+        L = np.array([p['position'] for p in j.get('control_points', [])], float) / 4.0
+    else:
+        L = np.array([p['position'] if isinstance(p, dict) else p for p in j.get('line_points', [])], float)[::8] / 4.0  # xyz L2
+    if len(L) < 30: continue
     lines.append(L)
 if NL: lines = lines[:NL]
 Lall = np.concatenate(lines); lid = np.concatenate([np.full(len(L), i) for i, L in enumerate(lines)])

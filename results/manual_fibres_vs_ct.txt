@@ -1,0 +1,13 @@
+# gt_pred_align.py DATA OUT --sources ct,ct_kx2 --lines-dir <266 files of fibers/manual/hub_fibers_266> (job log: "fibres downloaded: 266", "232 lines, 96679 points"); "per line" = per fibre with >= 100 points
+[ct] pooled mean profile: -16:76.7 -15:76.8 -14:76.8 -13:76.9 -12:76.7 -11:76.7 -10:76.6 -9:76.2 -8:75.7 -7:75.0 -6:74.4 -5:74.5 -4:76.3 -3:82.4 -2:94.3 -1:107.4 0:113.1 1:108.8 2:98.3 3:87.9 4:81.0 5:77.9 6:77.3 7:77.9 8:78.5 9:78.7 10:78.9 11:79.0 12:79.0 13:78.8 14:78.5 15:78.2 16:77.9
+[ct] sector peaks: points with a peak 89137, median |peak| 0.52
+[ct] const+t fit: const -0.146  t = (+0.348, +0.310) L2 vx  rms 2.132  (rms0 2.162)
+[ct] z-linear: t(z) = (+0.248, +0.378) + (+0.075, -0.050) * (z - 3000) / 1000
+[ct] per line (188): median t (+0.00, +0.02); lines with ty < 0: 82
+[ct_kx2] pooled mean profile: -16:76.6 -15:76.7 -14:76.8 -13:76.9 -12:76.9 -11:76.7 -10:76.2 -9:75.8 -8:75.4 -7:75.1 -6:75.4 -5:76.9 -4:81.0 -3:88.0 -2:96.3 -1:102.9 0:105.3 1:102.5 2:96.0 3:88.9 4:83.3 5:80.0 6:78.7 7:78.5 8:78.8 9:79.2 10:79.3 11:79.2 12:79.0 13:78.9 14:78.6 15:78.3 16:77.9
+[ct_kx2] sector peaks: points with a peak 89137, median |peak| 1.28
+[ct_kx2] const+t fit: const -0.107  t = (-1.544, +0.197) L2 vx  rms 2.206  (rms0 2.480)
+[ct_kx2] z-linear: t(z) = (-1.580, +0.212) + (+0.027, -0.011) * (z - 3000) / 1000
+[ct_kx2] per line (188): median t (-1.36, +0.02); lines with ty < 0: 78
+known-answer check: ct_kx2 - ct translation = (-1.891, -0.112); expected (-2, 0)
+ct_kx2 - ct translation = (-1.891, -0.112) L2 vx (positive: the source sits further along +x/+y than the CT)
