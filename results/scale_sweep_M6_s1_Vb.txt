@@ -1,0 +1,14 @@
+== M6_s1_Vb: <published kit>/repro/runs/M6/M6_s1_Vb dr=18.794 z=[690,8395) window +-4 vx smooth []
+   none               f025 0.5739  f05 0.8660  med|res| 0.209  shift mean +0.00 |shift| mean 0.00 vx  points 152081  lines 51
+   sector             f025 0.6038  f05 0.8897  med|res| 0.197  shift mean +0.94 |shift| mean 1.35 vx  points 152081  lines 51
+   t_ct               f025 0.6030  f05 0.8902  med|res| 0.198  shift mean +0.04 |shift| mean 1.18 vx  points 152079  lines 51
+   t_ct_neg           f025 0.4966  f05 0.7966  med|res| 0.252  shift mean -0.04 |shift| mean 1.18 vx  points 152084  lines 51
+   t_ct_rot+90        f025 0.5547  f05 0.8509  med|res| 0.219  shift mean +0.04 |shift| mean 1.29 vx  points 152079  lines 51
+   t_ct_rot-90        f025 0.5424  f05 0.8412  med|res| 0.226  shift mean -0.04 |shift| mean 1.29 vx  points 152081  lines 51
+   t_ct_z             f025 0.6032  f05 0.8906  med|res| 0.198  shift mean +0.04 |shift| mean 1.18 vx  points 152077  lines 51
+   t_ct_x0.5          f025 0.5962  f05 0.8842  med|res| 0.200  shift mean +0.02 |shift| mean 0.59 vx  points 152081  lines 51
+   t_ct_x0.75         f025 0.6023  f05 0.8886  med|res| 0.198  shift mean +0.03 |shift| mean 0.88 vx  points 152080  lines 51
+   t_ct_x1.25         f025 0.5988  f05 0.8887  med|res| 0.199  shift mean +0.04 |shift| mean 1.47 vx  points 152078  lines 51
+   t_ct_x1.5          f025 0.5910  f05 0.8837  med|res| 0.203  shift mean +0.05 |shift| mean 1.76 vx  points 152077  lines 51
+   t_ct_x2            f025 0.5633  f05 0.8635  med|res| 0.216  shift mean +0.07 |shift| mean 2.35 vx  points 152077  lines 51
+   t_ct_x2.5          f025 0.5235  f05 0.8319  med|res| 0.236  shift mean +0.09 |shift| mean 2.94 vx  points 152075  lines 51

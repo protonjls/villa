@@ -1,0 +1,8 @@
+== M6_s2_Vb: <published kit>/repro/runs/M6/M6_s2_Vb dr=18.763 z=[690,8395) window +-4 vx smooth []
+   none               f025 0.5747  f05 0.8658  med|res| 0.210  shift mean +0.00 |shift| mean 0.00 vx  points 152095  lines 51
+   sector             f025 0.6039  f05 0.8902  med|res| 0.197  shift mean +0.94 |shift| mean 1.35 vx  points 152093  lines 51
+   t_ct               f025 0.6019  f05 0.8895  med|res| 0.198  shift mean +0.04 |shift| mean 1.18 vx  points 152089  lines 51
+   t_ct_neg           f025 0.4980  f05 0.7979  med|res| 0.251  shift mean -0.04 |shift| mean 1.18 vx  points 152099  lines 51
+   t_ct_rot+90        f025 0.5554  f05 0.8515  med|res| 0.219  shift mean +0.04 |shift| mean 1.29 vx  points 152089  lines 51
+   t_ct_rot-90        f025 0.5424  f05 0.8421  med|res| 0.225  shift mean -0.04 |shift| mean 1.29 vx  points 152098  lines 51
+   t_ct_z             f025 0.6020  f05 0.8907  med|res| 0.198  shift mean +0.04 |shift| mean 1.18 vx  points 152088  lines 51

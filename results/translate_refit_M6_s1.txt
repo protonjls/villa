@@ -1,0 +1,8 @@
+== refit_M6_s1: <our refit>/2026-11-29_PHerc0332_slice-690-8395_135475-patch_Vb_M6_s1_25k dr=18.788 z=[690,8395) window +-4 vx smooth []
+   none               f025 0.5746  f05 0.8658  med|res| 0.209  shift mean +0.00 |shift| mean 0.00 vx  points 152083  lines 51
+   sector             f025 0.6034  f05 0.8897  med|res| 0.197  shift mean +0.94 |shift| mean 1.35 vx  points 152082  lines 51
+   t_ct               f025 0.6028  f05 0.8901  med|res| 0.198  shift mean +0.04 |shift| mean 1.18 vx  points 152079  lines 51
+   t_ct_neg           f025 0.4960  f05 0.7972  med|res| 0.252  shift mean -0.04 |shift| mean 1.18 vx  points 152084  lines 51
+   t_ct_rot+90        f025 0.5541  f05 0.8500  med|res| 0.220  shift mean +0.04 |shift| mean 1.29 vx  points 152078  lines 51
+   t_ct_rot-90        f025 0.5432  f05 0.8424  med|res| 0.226  shift mean -0.04 |shift| mean 1.29 vx  points 152083  lines 51
+   t_ct_z             f025 0.6036  f05 0.8910  med|res| 0.198  shift mean +0.04 |shift| mean 1.18 vx  points 152075  lines 51

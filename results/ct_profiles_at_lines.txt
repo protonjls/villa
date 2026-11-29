@@ -1,0 +1,18 @@
+51 lines, 152139 points
+2017 level-2 chunks to read
+read 2017 stored chunks in 22 s
+pooled mean profile (offset: intensity): -16:80 -15:80 -14:80 -13:80 -12:80 -11:80 -10:80 -9:80 -8:79 -7:78 -6:76 -5:73 -4:71 -3:74 -2:84 -1:97 0:104 1:105 2:103 3:100 4:96 5:92 6:89 7:87 8:86 9:85 10:84 11:84 12:84 13:84 14:84 15:84 16:84
+sector peaks: n=612, |peak|<=2: 0.79, median |peak| 1.0 vx
+corr(peak offset, fit smooth residual) over sectors: -0.655; slope vx/winding -6.6
+  sector   0: median peak +0.0 vx, median fit residual +0.07
+  sector  30: median peak +0.0 vx, median fit residual +0.15
+  sector  60: median peak -1.0 vx, median fit residual +0.11
+  sector  90: median peak +0.0 vx, median fit residual +0.06
+  sector 120: median peak -1.0 vx, median fit residual +0.07
+  sector 150: median peak +0.0 vx, median fit residual +0.05
+  sector 180: median peak +1.0 vx, median fit residual -0.01
+  sector 210: median peak +3.0 vx, median fit residual -0.20
+  sector 240: median peak +4.0 vx, median fit residual -0.26
+  sector 270: median peak +3.0 vx, median fit residual -0.15
+  sector 300: median peak +1.0 vx, median fit residual -0.01
+  sector 330: median peak +1.0 vx, median fit residual +0.03

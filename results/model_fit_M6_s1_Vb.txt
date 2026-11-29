@@ -1,0 +1,14 @@
+cloud centre 2058.695523394433 2065.1098616907784 umbilicus mean 2050.3265785299322 2106.7253643516697
+const                                                   rms0 1.898 R2 0.000 rms 1.649  const=+0.93893
+const+tx+ty                                             rms0 1.898 R2 0.606 rms 1.036  const=+0.90509  tx=-0.5265  ty=-1.8117
+const+tx+ty+scale_umb                                   rms0 1.898 R2 0.617 rms 1.021  const=+2.1069  tx=-0.53463  ty=-1.8667  scale_umb=-0.0012422
+const+tx+ty+tx_z+ty_z                                   rms0 1.898 R2 0.624 rms 1.011  const=+0.90057  tx=-0.52374  ty=-1.8864  tx_z=-0.051168  ty_z=+0.56938
+const+tx+ty+sx_origin+sy_origin+rot_origin+shear        rms0 1.898 R2 0.689 rms 0.920  const=+1.0483  tx=-9.3839  ty=+4.7463  sx_origin=-0.00051362  sy_origin=+0.00031286  rot_origin=-0.0041459  shear=+0.00057653
+tx+ty                                                   rms0 1.898 R2 0.605 rms 1.375  tx=-0.50346  ty=-1.8584
+scale_origin                                            rms0 1.898 R2 0.362 rms 1.785  scale_origin=-0.00028034
+tx+ty+scale_origin                                      rms0 1.898 R2 0.582 rms 1.067  tx=-2.3376  ty=-3.6422  scale_origin=+0.00088667
+tx+ty+scale_umb                                         rms0 1.898 R2 0.583 rms 1.066  tx=-0.51954  ty=-1.7746  scale_umb=+0.00088943
+tx+ty+sx_origin+sy_origin                               rms0 1.898 R2 0.622 rms 1.014  tx=-1.574  ty=-4.9923  sx_origin=+0.0004931  sy_origin=+0.0015179
+tx+ty+sx_origin+sy_origin+rot_origin+shear              rms0 1.898 R2 0.684 rms 0.928  tx=-11.279  ty=+2.0767  sx_origin=+0.00043497  sy_origin=+0.0015495  rot_origin=-0.0041081  shear=+0.00058914
+tx+ty+tx_z+ty_z                                         rms0 1.898 R2 0.624 rms 1.353  tx=-0.49652  ty=-1.9382  tx_z=-0.086099  ty_z=+0.61206
+tx+ty+tx_z+ty_z+scale_umb                               rms0 1.898 R2 0.602 rms 1.042  tx=-0.51781  ty=-1.8495  tx_z=-0.043554  ty_z=+0.56869  scale_umb=+0.00088456
