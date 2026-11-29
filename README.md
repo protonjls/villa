@@ -43,12 +43,12 @@ fit-frame voxels; x and y are zarr axes.
    (L2), correlation 0.79 with z and -0.03 with the file sequence number; the two tracing series (001001-001021 and
    001022-001051, each descending in z) give ty within 0.45 voxels of each other at equal z on 10 of 11 line pairs
    (`results/line_offsets_vs_z_seq.txt`).
-6. **The lines were probably drawn on another export.** Every line file records
-   `coordinate_base_shape_zyx [33592, 15762, 15762]`; level 0 of the public masked zarr and of its vcd3d copy is
-   `[33592, 15761, 15761]` (`results/volume_shapes.txt`). We did not find which volume or transform the lines came from.
-   The Lasagna manifest also records `[33592, 15761, 15761]`. At the line points, the published 2.399 um -> 7.91 um
-   registrations (`PHerc0332/transforms/`: r1, r2 and r2's start matrix) differ from each other by patterns unlike
-   a uniform translation, so swapping one for another does not explain it.
+6. **Cause not found.** Every line file records `coordinate_base_shape_zyx [33592, 15762, 15762]`. That is twice
+   the shape of level 1 of the public masked zarr (`[16796, 7881, 7881]`; level 0 is `[33592, 15761, 15761]`), so it
+   fits tracing on level 1 of this same zarr and is not by itself a sign of another volume (`results/volume_shapes.txt`;
+   corrected 2026-11-29, an earlier version of this README read it as one). At the line points, the published
+   2.399 um -> 7.91 um registrations (`PHerc0332/transforms/`: r1, r2 and r2's start matrix) differ from each other by
+   patterns unlike a uniform translation, so swapping one for another does not explain it either.
 
 `figures/overlay_line001007.png` shows line 001007 on level-1 CT slices: at the top of the ring (left panel) the
 line as published (red) runs along the lower (+y) edge of the bright sheets or in the gap below them; moved by t

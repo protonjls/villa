@@ -5,3 +5,4 @@ slice-line coordinate_base_shape_zyx (all 51 files):
 20251211183505-2.399um-0.2m-78keV-masked.zarr/2/.zarray shape: "shape":[8398,3941,3941]
 20251211183505-2.399um-0.2m-78keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/zarr.json shape: "shape":[33592,15761,15761]
 Lasagna manifest (PHerc0332-20251211183505-lasagna-20260724.lasagna.json) base_shape_zyx: "base_shape_zyx":[33592,15761,15761]
+20251211183505-2.399um-0.2m-78keV-masked.zarr/1/.zarray shape: "shape":[16796,7881,7881]  (2 x level 1 = [33592, 15762, 15762])
