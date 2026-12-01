@@ -1,7 +1,7 @@
 Slice f025 with the 51 lines moved by t = (-0.50, -1.86) L2 voxels (t_ct) and unmoved (none), scorer step 2,
 split into a long-scale part (running median over 0.04 rev along each line) and the short-scale rest.
 Produced by scripts/gt_fitcontour.py via scripts/e2_post_job.sh. Arm names: refit_M6_s1 = resolution 32 (recipe as published);
-F16 = resolution 16; F16sig8 = 16 + smoothing sigma 8; F12sig8 = 12 + sigma 8; sig8 = sigma 8 at 32;
+F24 = resolution 24; F20 = resolution 20; F16 = resolution 16; F16sig8 = 16 + smoothing sigma 8; F12sig8 = 12 + sigma 8; sig8 = sigma 8 at 32;
 E1w12_s2 = resolution 32 + winding-model loss weight 12, seed 2. _s1/_s2 = seed.
 
 == refit_M6_s1/t_ct
@@ -68,3 +68,23 @@ short-scale part: std 0.220  MAD-std 0.175  f025 alone 0.7905
 f025 0.6309  f05 0.8986
 long-scale part (running median over 0.04 rev): std 0.216  f025 alone 0.8082
 short-scale part: std 0.219  MAD-std 0.174  f025 alone 0.7916
+
+== F24_s1/none
+f025 0.5877  f05 0.8716
+long-scale part (running median over 0.04 rev): std 0.250  f025 alone 0.7447
+short-scale part: std 0.224  MAD-std 0.184  f025 alone 0.7781
+
+== F24_s1/t_ct
+f025 0.6169  f05 0.8966
+long-scale part (running median over 0.04 rev): std 0.214  f025 alone 0.8003
+short-scale part: std 0.223  MAD-std 0.183  f025 alone 0.7790
+
+== F20_s1/none
+f025 0.5944  f05 0.8741
+long-scale part (running median over 0.04 rev): std 0.249  f025 alone 0.7525
+short-scale part: std 0.222  MAD-std 0.180  f025 alone 0.7829
+
+== F20_s1/t_ct
+f025 0.6238  f05 0.8993
+long-scale part (running median over 0.04 rev): std 0.213  f025 alone 0.8043
+short-scale part: std 0.221  MAD-std 0.180  f025 alone 0.7838
