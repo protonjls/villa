@@ -1,0 +1,17 @@
+control refit_M6_s1: 107 jumps over 152083 points = 0.70/1k; spikes 19, steps 88
+
+== F16_s1: 167 jumps over 152079 points = 1.10/1k; shared with control (+-2 pts) 81; new 86
+   kind: spike:37 step:130   (control spikes 19 steps 88)
+   |dW| rounded: arm 1:167   control 1:107
+   by umbilicus radius: [0,230) 0/0  [230,400) 0/0  [400,600) 0/0  [600,800) 11/5  [800,1000) 106/68  [1000,1200) 33/22  [1200,1600) 17/12  [1600,2000) 0/0  (arm/control)
+   by z: [1891,2302) 31/14  [2302,2713) 16/10  [2713,3124) 22/15  [3124,3535) 46/43  [3535,3946) 30/17  [3946,4356) 22/8
+   lines gaining most (line: arm/control): 18:7/2 12:7/2 30:9/5 23:8/4 21:6/2 16:5/1 0:7/3 44:4/1
+   lines with any jump: arm 40 / control 36 of 51
+
+== F16sig8_s1: 200 jumps over 152068 points = 1.32/1k; shared with control (+-2 pts) 83; new 117
+   kind: spike:47 step:153   (control spikes 19 steps 88)
+   |dW| rounded: arm 1:200   control 1:107
+   by umbilicus radius: [0,230) 0/0  [230,400) 0/0  [400,600) 0/0  [600,800) 14/5  [800,1000) 113/68  [1000,1200) 43/22  [1200,1600) 30/12  [1600,2000) 0/0  (arm/control)
+   by z: [1891,2302) 36/14  [2302,2713) 18/10  [2713,3124) 20/15  [3124,3535) 63/43  [3535,3946) 38/17  [3946,4356) 25/8
+   lines gaining most (line: arm/control): 0:14/3 23:12/4 18:9/2 30:11/5 39:5/0 14:9/4 35:6/2 24:4/0
+   lines with any jump: arm 41 / control 36 of 51

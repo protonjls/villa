@@ -1,0 +1,24 @@
+Vb stage (Va 10k + Vb 15k steps), kit scorer, published slice lines (not moved)
+f025/f05 = fraction of line points within 0.25/0.5 winding; jumps = one-winding jumps per 1000 line points;
+held_patches = held-out patch score; held_off / train_off = anchors equal_fiber_off (lower is better);
+fit_s = wall time of Va + Vb on one H100 MIG 2g.20gb slice (node-dependent)
+name	seed	f025	f05	jumps	held_patches	held_off	train_off	fit_s
+refit_res32	1	0.5746	0.8658	0.7036	0.7043	0.3064	0.1966	16121
+sig8_res32	1	0.5750	0.8655	0.7496	0.7055	0.3027	0.1984	19763
+res16	1	0.5975	0.8731	1.0981	0.7120	0.2952	0.1913	16526
+res16	2	0.5987	0.8749	1.1178	0.7152	0.2950	0.1910	15638
+res16_sig8	1	0.5997	0.8725	1.3086	0.7218	0.2866	0.1863	17119
+res16_sig8	2	0.6008	0.8745	1.2164	0.7227	0.2874	0.1879	16952
+res12_sig8	1	0.6000	0.8708	1.7426	0.7166	0.2888	0.1844	20007
+res16_sig8_w3	1	0.5991	0.8730	1.1770	0.7278	0.2856	0.1863	20184
+E1w12_res32	2	0.5757	0.8669	0.7232	0.7075	0.3018	0.1973	22091
+
+refit_res32: run b-refit-m6m-s1; Vb overrides vs M6 recipe: (recipe as published)
+sig8_res32: run b-sig8-s1; Vb overrides vs M6 recipe: {'optimizer_flow_grad_smoothing_sigma_voxels': (16.0, 8.0)}
+res16: run b-f16-s1; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 16)}
+res16: run b-f16-s2; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 16)}
+res16_sig8: run b-f16sig8-s1; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 16), 'optimizer_flow_grad_smoothing_sigma_voxels': (16.0, 8.0)}
+res16_sig8: run b-f16sig8-s2; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 16), 'optimizer_flow_grad_smoothing_sigma_voxels': (16.0, 8.0)}
+res12_sig8: run b-f12sig8-s1; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 12), 'optimizer_flow_grad_smoothing_sigma_voxels': (16.0, 8.0)}
+res16_sig8_w3: run b-f16sig8w3-s1; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 16), 'optimizer_flow_grad_smoothing_sigma_voxels': (16.0, 8.0), 'dense_spacing_mode': ('grad_mag', 'winding_model'), 'input_use_winding_inference': (False, True), 'loss_weight_dense_spacing': (0.0, 3.0), 'loss_weight_dense_spacing_density': (None, 3.0)}
+E1w12_res32 (resolution 32 + winding-model loss weight 12, seed 2; baseline for the seed-2 moved-lines score): run b-e1m-w12-s2; Vb overrides vs M6 recipe: {'dense_spacing_mode': ('grad_mag', 'winding_model'), 'input_use_winding_inference': (False, True), 'loss_weight_dense_spacing': (0.0, 12.0), 'loss_weight_dense_spacing_density': (None, 12.0)}

@@ -1,0 +1,8 @@
+a_fail_b_pass line 001038 zyx (3284.0,2891.6,2181.0) res_a +0.257 res_b +0.238
+a_fail_b_pass line 001012 zyx (2661.0,1480.0,1568.5) res_a +0.273 res_b +0.192
+a_fail_b_pass line 001019 zyx (2053.8,2253.9,3072.4) res_a -0.329 res_b -0.248
+a_fail_b_pass line 001011 zyx (2693.5,1299.4,2976.2) res_a +0.298 res_b +0.153
+b_fail_a_pass line 001031 zyx (3667.1,1504.9,890.3) res_a +0.250 res_b +0.343
+b_fail_a_pass line 001050 zyx (2738.3,1482.4,2973.3) res_a -0.124 res_b -0.290
+b_fail_a_pass line 001025 zyx (4167.0,2195.1,1063.9) res_a +0.192 res_b +0.282
+b_fail_a_pass line 001035 zyx (3407.7,2905.1,2168.6) res_a -0.171 res_b -0.319
