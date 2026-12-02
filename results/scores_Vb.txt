@@ -7,6 +7,7 @@ refit_res32	1	0.5746	0.8658	0.7036	0.7043	0.3064	0.1966	16121
 sig8_res32	1	0.5750	0.8655	0.7496	0.7055	0.3027	0.1984	19763
 res24	1	0.5880	0.8719	0.7956	0.7125	0.2960	0.1943	14988
 res20	1	0.5945	0.8739	0.9008	0.7140	0.2919	0.1922	15354
+res20	2	0.5933	0.8734	0.9008	0.7127	0.2926	0.1923	16551
 res16	1	0.5975	0.8731	1.0981	0.7120	0.2952	0.1913	16526
 res16	2	0.5987	0.8749	1.1178	0.7152	0.2950	0.1910	15638
 res16_sig8	1	0.5997	0.8725	1.3086	0.7218	0.2866	0.1863	17119
@@ -19,6 +20,7 @@ refit_res32: run b-refit-m6m-s1; Vb overrides vs M6 recipe: (recipe as published
 sig8_res32: run b-sig8-s1; Vb overrides vs M6 recipe: {'optimizer_flow_grad_smoothing_sigma_voxels': (16.0, 8.0)}
 res24: run b-f24-s1; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 24)}
 res20: run b-f20-s1; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 20)}
+res20: run b-f20-s2; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 20)}
 res16: run b-f16-s1; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 16)}
 res16: run b-f16-s2; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 16)}
 res16_sig8: run b-f16sig8-s1; Vb overrides vs M6 recipe: {'model_flow_voxel_resolution': (32, 16), 'optimizer_flow_grad_smoothing_sigma_voxels': (16.0, 8.0)}

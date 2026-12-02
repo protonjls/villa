@@ -16,7 +16,8 @@ is 16 in the M6 Vb recipe and unset in Va (code default 32).
 ## Findings
 
 1. **A finer flow lattice raises slice f025, by about 0.025 at resolution 16; smoothing alone does not.** Seed 1, f025
-   0.5746 (32) -> 0.5880 (24) -> 0.5945 (20) -> 0.5975 (16): most of the gain comes by resolution 20.
+   0.5746 (32) -> 0.5880 (24) -> 0.5945 (20) -> 0.5975 (16): most of the gain comes by resolution 20 (seed 2: 0.5933 at
+   20, 0.5987 at 16).
 
    | refit (M6 recipe + overrides) | seed | f025 | f05 | jumps / 1000 points | held-out patches | held-out anchors off |
    |---|---|---|---|---|---|---|
@@ -25,6 +26,7 @@ is 16 in the M6 Vb recipe and unset in Va (code default 32).
    | smoothing sigma 8 | 1 | 0.5750 | 0.8655 | 0.75 | 0.7055 | 0.303 |
    | resolution 24 | 1 | 0.5880 | 0.8719 | 0.80 | 0.7125 | 0.296 |
    | resolution 20 | 1 | 0.5945 | 0.8739 | 0.90 | 0.7140 | 0.292 |
+   | resolution 20 | 2 | 0.5933 | 0.8734 | 0.90 | 0.7127 | 0.293 |
    | resolution 16 | 1 | 0.5975 | 0.8731 | 1.10 | 0.7120 | 0.295 |
    | resolution 16 | 2 | 0.5987 | 0.8749 | 1.12 | 0.7152 | 0.295 |
    | resolution 16 + smoothing sigma 8 | 1 | 0.5997 | 0.8725 | 1.31 | 0.7218 | 0.287 |
@@ -35,17 +37,17 @@ is 16 in the M6 Vb recipe and unset in Va (code default 32).
    Seed-to-seed spread at resolution 32 is about 0.002 (published seeds 0.5739 / 0.5747; our refits of M6 and of
    M6 + a winding-model loss: 0.5742-0.5757). "held-out anchors off" is the scorer's `equal_fiber_off` (lower is
    better). `results/scores_Vb.txt` has every number plus the training anchors and wall times.
-2. **Held-out data improve too.** Held-out patches 0.7043 (resolution 32) -> 0.7125 (24) -> 0.7140 (20) -> 0.7120 / 0.7152 (16, seeds 1 / 2) ->
-   0.7218 / 0.7227 (resolution 16 + sigma 8); held-out anchors off 0.306 -> 0.296 -> 0.292 -> 0.295 / 0.295 -> 0.287 / 0.287. So the finer lattice
+2. **Held-out data improve too.** Held-out patches 0.7043 (resolution 32) -> 0.7125 (24) -> 0.7140 / 0.7127 (20, seeds 1 / 2) -> 0.7120 / 0.7152 (16) ->
+   0.7218 / 0.7227 (resolution 16 + sigma 8); held-out anchors off 0.306 -> 0.296 -> 0.292 / 0.293 -> 0.295 / 0.295 -> 0.287 / 0.287. So the finer lattice
    does not just bend the surface toward the inputs; it scores better on data the fit did not see.
 3. **The gain holds with corrected lines.** With the 51 lines moved by t = (-0.50, -1.86) L2 voxels (the offset from
    the CT reported in branch `pherc0332-slice-line-offset`), f025 goes 0.6027 (resolution 32) -> 0.6169 (24) ->
-   0.6238 (20) -> 0.6279 (16) -> 0.6294 (16 + sigma 8), seed 1. Seed 2: 0.6309 (16 + sigma 8) against 0.6022 for our seed-2
+   0.6238 (20) -> 0.6279 (16) -> 0.6294 (16 + sigma 8), seed 1. Seed 2: 0.6220 (20), 0.6309 (16 + sigma 8) against 0.6022 for our seed-2
    resolution-32 refit with a winding-model loss (0.5757 unmoved; no plain seed-2 refit at 32). Resolution 12 + sigma 8:
    0.6305 (`results/moved_lines.txt`).
 4. **Cost: more one-winding jumps along the lines.** A jump is a step of one winding in the residual between
    neighbouring line points (the fit's sheet for that winding switches to the next one there). Per 1000 line points:
-   0.70 (resolution 32) -> 0.80 (24) -> 0.90 (20) -> 1.10 / 1.12 (16, seeds 1 / 2) -> 1.31 / 1.22 (16 + sigma 8) -> 1.74
+   0.70 (resolution 32) -> 0.80 (24) -> 0.90 / 0.90 (20, seeds 1 / 2) -> 1.10 / 1.12 (16) -> 1.31 / 1.22 (16 + sigma 8) -> 1.74
    (12 + sigma 8). The new
    jumps are all one winding, spread over z and radius, and sit where the resolution-32 fit already has its
    clusters (right side and bottom of the ring), not in new regions (`figures/jumps_xy.png`,
@@ -65,7 +67,7 @@ is 16 in the M6 Vb recipe and unset in Va (code default 32).
    points, on level-1 CT: the line (magenta) and the sheets of its winding family from both fits (yellow 32, cyan
    16 + sigma 8). Most of these points sit near the 0.25 threshold, so the two fits differ by a few voxels there.
 8. **Little extra time on this crop, larger checkpoints.** Va + Vb wall time 16121 s at resolution 32, 14988 s at 24,
-   15354 s at 20, 16526 / 15638 s at 16, 17119 / 16952 s at 16 + sigma 8, 20007 s at 12 + sigma 8 (different nodes), all
+   15354 / 16551 s at 20, 16526 / 15638 s at 16, 17119 / 16952 s at 16 + sigma 8, 20007 s at 12 + sigma 8 (different nodes), all
    on a 2g.20gb MIG slice. The Vb checkpoint grows from 0.27 GB (32) to 0.57 GB (24), 0.95 GB (20), 1.8 GB (16) and
    4.2 GB (12).
 
@@ -75,7 +77,8 @@ is 16 in the M6 Vb recipe and unset in Va (code default 32).
   the slice lines, and held-out patches and anchors improve over 32 at every finer setting tried. Dropping the
   `model_flow_voxel_resolution: 32` override (villa's default is 16) gains about 0.025 f025 at about 1.6x the jump
   rate. Resolution 20 gets about 85 % of that gain (+0.020) at 1.3x the jump rate (0.90 against 0.70) and held-out
-  scores as good as 16 on seed 1; 24 gets about 60 % (+0.013) at 1.14x. Seed 1 only for 24 and 20.
+  scores within 0.003 of 16 on both seeds (seed 2: 0.5933, +0.019 over the published seed-2 M6 fit's 0.5747, at the
+  same 0.90 jumps); 24 gets about 60 % (+0.013) at 1.14x (seed 1 only).
 - Whether the extra jumps matter depends on how they show up in the meshes people render; we did not render or
   inspect meshes.
 - Smoothing sigma 8 adds nothing on its own; with resolution 16 it adds about +0.002 f025 and +0.008-0.010 held-out
@@ -87,7 +90,7 @@ is 16 in the M6 Vb recipe and unset in Va (code default 32).
 - Slice metrics use the kit's 51 lines, which are offset from the CT (branch `pherc0332-slice-line-offset`); the
   gain holds with and without that correction.
 - Jumps are counted only along the 51 lines; we did not count them on the fitted meshes.
-- Resolutions 24 and 20 have one seed each. We did not try other smoothing values or longer schedules.
+- Resolution 24 has one seed. We did not try other smoothing values or longer schedules.
 
 ## Reproduce
 
