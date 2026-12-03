@@ -182,6 +182,7 @@ CHECKPOINT_MODEL_SHAPE_KEYS = (
     "model_flow_integration_solver",
     "model_num_flow_stages", "model_flow_bounds_z_margin",
     "model_flow_bounds_radius", "model_flow_voxel_resolution",
+    "model_flow_field_low_res_scale_factor",
     "model_flow_field_type", "model_gap_expander_logit_resolution",
     "model_gap_expander_capacity_windings",
     "model_gap_expander_lr_scale",
@@ -211,6 +212,7 @@ MODEL_STAGE_KEYS = frozenset({
     "model_num_flow_stages",
     "model_flow_bounds_radius",
     "model_flow_voxel_resolution",
+    "model_flow_field_low_res_scale_factor",
     "model_flow_field_type",
     "model_flow_field_direct_lr",
     "model_gap_expander_logit_resolution",
@@ -228,6 +230,7 @@ _MODEL_STRUCTURE_KEYS = frozenset({
     "model_flow_bounds_z_margin",
     "model_flow_bounds_radius",
     "model_flow_voxel_resolution",
+    "model_flow_field_low_res_scale_factor",
     "model_flow_field_type",
     "model_flow_field_direct_lr",
     "model_gap_expander_logit_resolution",
@@ -410,6 +413,7 @@ def _field_spec(key, default):
                     "pcl_link_window_points",
                     "pcl_link_window_min_points",
                     "pcl_patch_overlap_max_pairs",
+                    "model_flow_field_low_res_scale_factor",
                 } else 0),
             maximum=(1_000_000 if key == "output_num_slices_for_visualization"
                      else 16 if key == "fit_volume_level"
@@ -465,6 +469,8 @@ class Config:
         self.model_flow_bounds_z_margin = 160
         self.model_flow_bounds_radius = 3200
         self.model_flow_voxel_resolution = 16
+        # Coarse flow-lattice cells are this many fine cells wide.
+        self.model_flow_field_low_res_scale_factor = 6
         self.model_flow_field_type = "cartesian"
         self.model_flow_field_high_res_lr_scale_initial = 0.2
         self.model_flow_field_high_res_lr_scale_final = 0.2

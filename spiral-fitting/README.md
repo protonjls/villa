@@ -752,6 +752,18 @@ leading axis (`flow_field.flows.{0,1}` are `[stages, 3, ...]`), integrated in
 order by one fused kernel launch per direction; the inverse runs the slabs
 backwards in reverse order. One stage is the original single-field model.
 
+## Flow lattice spacing
+
+The flow field has two lattices whose displacements add: a fine one with cells
+`model_flow_voxel_resolution` scroll voxels wide (default 16) and a coarse one
+whose cells are `model_flow_field_low_res_scale_factor` fine cells wide
+(default 6, so about 96 voxels). The factor lets the two spacings be set
+apart: for example a fine spacing of 20 with a factor of 10 gives a coarse
+spacing of about 200 voxels, close to the 192 of a fine spacing of 32 with the
+default factor. Both settings shape the model, so a checkpoint resumes only
+with the values it was written with; a checkpoint written before the factor
+existed loads with the default.
+
 ## Flow-gradient conditioning
 
 These optional settings change how the flow lattices are optimized, without
@@ -777,8 +789,9 @@ contaminating its neighborhood.
   and renormalized at nonperiodic borders to preserve constant gradients.
 - `optimizer_flow_grad_smoothing_low_res_sigma_voxels` overrides the coarse
   lattice's along-sheet width; 0 uses the same width as the fine lattice. With
-  the default fine spacing of 16 voxels and sixfold coarse spacing, a width of
-  32 voxels is 2 fine cells but only about 0.33 coarse cells. Very small widths
+  the default fine spacing of 16 voxels and sixfold coarse spacing
+  (`model_flow_field_low_res_scale_factor`, below), a width of 32 voxels is 2
+  fine cells but only about 0.33 coarse cells. Very small widths
   become identity kernels. The fitter reports effective widths at startup
   when smoothing is enabled. The across-ring width has no separate coarse
   override and is ignored for Cartesian fields.
