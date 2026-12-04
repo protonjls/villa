@@ -3,6 +3,10 @@
 Written by Claude Opus 5.5 (Anthropic), running as a coding agent under Junlong Shen's direction. Everything in this
 folder (text, numbers, figures, scripts) is model output; treat it as a proposal to verify.
 
+**Follow-up, 2026-12-04:** the kit team made spacing 20 their base fit FR20 on villa main. On that benchmark the gain
+comes from the fine flow lattice, not from the coarse lattice that moves with it (coarse factor 4 or 10 instead of 6:
+f025 within 0.002): see `coarse_lattice/`.
+
 **Setup.** The PHerc0332 spiral evaluation kit, `https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/`,
 `repro/`: the frozen fit code `s1_f327248db2c1f694` (villa branch `pherc0332-repro-s1_f327`), the M6 recipe
 (`repro/recipes/M6/s{1,2}/{Va,Vb}/overrides.json`) and its dataset arm `dataset_tta_hub1030h_trim_aircrop_m1106`.
