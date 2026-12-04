@@ -1,0 +1,16 @@
+pairs scored in both: 152045; jumps WC21_s1 124 | FR20_s1 161 | both 88 | FR20_s1 only 73 | WC21_s1 only 36
+|dW| at WC21_s1 jumps: n 124  median 0.54  p10 0.51  p90 0.64  >0.75 3%  >0.9 0%
+|dW| at FR20_s1 jumps: n 161  median 0.55  p10 0.51  p90 0.67  >0.75 5%  >0.9 1%
+|dW| of FR20_s1 at FR20_s1-only jump pairs: n 73  median 0.54  p10 0.50  p90 0.62  >0.75 3%  >0.9 1%
+|dW| of WC21_s1 at FR20_s1-only jump pairs: n 73  median 0.46  p10 0.30  p90 0.49  >0.75 0%  >0.9 0%
+|dW| of WC21_s1 at WC21_s1-only jump pairs: n 36  median 0.51  p10 0.50  p90 0.56  >0.75 3%  >0.9 0%
+|dW| of FR20_s1 at WC21_s1-only jump pairs: n 36  median 0.44  p10 0.40  p90 0.49  >0.75 0%  >0.9 0%
+|dW| at all pairs: WC21_s1 median 0.066 p99 0.33 | FR20_s1 median 0.064 p99 0.34
+  pairs with |dW| > 0.4: WC21_s1 552  FR20_s1 652
+  pairs with |dW| > 0.5: WC21_s1 124  FR20_s1 161
+  pairs with |dW| > 0.6: WC21_s1 24  FR20_s1 40
+  pairs with |dW| > 0.75: WC21_s1 4  FR20_s1 8
+  pairs with |dW| > 0.9: WC21_s1 0  FR20_s1 2
+FR20_s1-only jump pairs, WC21_s1 residual: both sides pass 3%, one side 51%, neither 47%
+FR20_s1-only jump pairs, FR20_s1 residual: both sides pass 0%, one side 58%, neither 42%
+FR20_s1-only jumps where WC21_s1 steps the same way: 100%; ratio |dW_FR20_s1|/|dW_WC21_s1| median 1.22
