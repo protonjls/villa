@@ -1,0 +1,11 @@
+# Vb (25k) scores, kit frozen s1_f327 scorer, 51 slice lines as published (step 8), 597 held-out patches, 22 held-out anchor fibres.
+# NTW = FR20 settings + input_use_tracks false; spacing 16 = NTW + model_flow_voxel_resolution 16 (Va and Vb).
+# jumps_per_1k: one-winding steps per 1000 line points (diag_slices.py); n/a = checkpoint not kept. Same-seed reruns are separate GPU runs (not bitwise repeatable).
+# run = this project's run directory (not published).
+arm	seed	f025	f05	held_patches	held_anchors_equal_fiber_off	held_anchors_pooled_off	train_anchors_equal_fiber_off	steps	model_state_sha256[:12]	jumps_per_1k	run
+NTW (rerun here)	1	0.5991	0.8798	0.7565	0.1727	0.1369	0.0699	25000	ed1c7e6c8b10	1.06	runs/n16c-fit-NTW-s1
+NTW (rerun here, again)	1	0.5983	0.8796	0.7561	0.1747	0.1397	0.0701	25000	7630f5f4fbd2	n/a	runs/n16b-fit-NTW-s1
+NTW (rerun here)	2	0.5992	0.8795	0.7590	0.1725	0.1374	0.0697	25000	503f304b784d	1.11	runs/n16c-fit-NTW-s2
+spacing 16	1	0.6050	0.8820	0.7613	0.1708	0.1363	0.0684	25000	b5aed0b93b2d	1.27	runs/n16b-fit-N16-s1
+spacing 16	2	0.6078	0.8829	0.7641	0.1667	0.1323	0.0690	25000	cc1afc790cfa	n/a	runs/n16b-fit-N16-s2
+spacing 16 (again)	2	0.6073	0.8827	0.7636	0.1677	0.1340	0.0687	25000	486678a9c306	1.33	runs/n16c-fit-N16-s2

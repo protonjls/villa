@@ -11,6 +11,11 @@ f025 within 0.002): see `coarse_lattice/`.
 already steps the same way by a median 0.45-0.46 winding, and FR20 steps about 1.2 times that. Steps of a whole winding
 stay at one or two per fit. See `jumps/`.
 
+**Spacing 16 on NTW, 2026-12-16:** on the kit's base fit NTW (FR20 without track inputs), spacing 16 instead of 20
+gives f025 0.6050 / 0.6078 against the published 0.5986 / 0.5978 (seeds 1 / 2) and better held-out patches and
+fibres on both seeds, at about 20% more jumps (1.27 / 1.33 against 1.06 / 1.11). It ran on a 40 GB MIG slice. See
+`spacing16/`.
+
 **Setup.** The PHerc0332 spiral evaluation kit, `https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/`,
 `repro/`: the frozen fit code `s1_f327248db2c1f694` (villa branch `pherc0332-repro-s1_f327`), the M6 recipe
 (`repro/recipes/M6/s{1,2}/{Va,Vb}/overrides.json`) and its dataset arm `dataset_tta_hub1030h_trim_aircrop_m1106`.
