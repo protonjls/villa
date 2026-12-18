@@ -1,0 +1,68 @@
+{
+  "volume": "s3://vesuvius-challenge-open-data/PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr",
+  "volume_scale": 2,
+  "voxel_size_um": 9.596,
+  "vol_shape": [
+    8398,
+    3941,
+    3941
+  ],
+  "q_phase_half_res": true,
+  "q_phase_shape": [
+    4199,
+    1971,
+    1971
+  ],
+  "q_phase_voxel_size_um": 19.192,
+  "bbox_zyx": [
+    1776,
+    1030,
+    584,
+    2913,
+    3180,
+    3345
+  ],
+  "tile_side": 192,
+  "tile_overlap": 38,
+  "tile_stride": 154,
+  "stage1": [
+    {
+      "worker_id": 0,
+      "inferred": 1626,
+      "empty_skipped": 9,
+      "surfaces": 0,
+      "band_direct_chunks": 952,
+      "q_direct_chunks": 213,
+      "spills": 6904,
+      "elapsed_s": 1408.876605272293
+    }
+  ],
+  "band_merged_chunks": 2370,
+  "q_merged_chunks": 354,
+  "stage2_sync": {
+    "n_active_tiles": 1626,
+    "c_global": 0.00857638231770722,
+    "circ_R": 0.222876919104991,
+    "z2_stats": {
+      "edges": 16643,
+      "frustrated": 49,
+      "frustrated_frac": 0.0029441807366460374
+    },
+    "offset_stats": {
+      "edges": 16105,
+      "supported_tiles": 1608,
+      "branch_cut_omitted": 546,
+      "frustrated_omitted": 91,
+      "int_snapped_edges": 14178,
+      "ridge_locked_tiles": 1563,
+      "edge_residual_median_abs": 0.2599043450285836,
+      "edge_residual_p95_abs": 1.1490359887243695
+    }
+  },
+  "stage3_phase": {
+    "direct_chunks": 567,
+    "merged_chunks": 0,
+    "elapsed_s": 23.90081787109375
+  },
+  "elapsed_total_s": 1496.9149005413055
+}

@@ -1,0 +1,20 @@
+sha 4aedfb25892acd8f2b662b6e6d50cc845df5335c ckpt https://huggingface.co/scrollprize/winding_surface_model_v3/resolve/c465422ef757649cbe3e4c9e0c98316129453e71/winding_surface_model_v3.pt bbox 1777 1030 585 2913 3180 3345 umb 2093.3 2057.5 linez 1900 2781
+g35.nibi.sharcnet
+12
+               total        used        free      shared  buff/cache   available
+Mem:            2015          79         552           2        1383        1917
+/dev/md127       12T   69G   11T   1% /local
+GPU 0: NVIDIA H100 80GB HBM3 (UUID: GPU-78ef2b41-954f-d1e9-6632-8033f2d37122)
+  MIG 3g.40gb     Device  0: (UUID: MIG-27c9bceb-567c-5c01-b55e-ab8c0f71b07d)
+staged env + source in 972 s
+patched normalize_ct to CPU: /opt/w/src2/vesuvius/src/vesuvius/neural_tracing/winding_models/atlas_surface/model.py
+vc_reader rebuild rc=0 in 128 s
+extra deps rc=0
+import ok torch 2.11.0+cu128 cuda True NVIDIA H100 80GB HBM3 MIG 3g.40gb zarr 3.3.0
+ckpt ok 1180923329 bytes
+f4a8747c12cf499ead3cb25ece58ee812b20f88eb102768046b8b601c720e0d9  /localscratch/junlong6.30652293.0/ckpt.pt
+infer rc=0 in 1501 s
+1.7G	/localscratch/junlong6.30652293.0/wsm/fields.zarr/Q
+3.3G	/localscratch/junlong6.30652293.0/wsm/fields.zarr/band
+1.4G	/localscratch/junlong6.30652293.0/wsm/fields.zarr/phase
+check rc=0

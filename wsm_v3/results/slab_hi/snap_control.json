@@ -1,0 +1,32 @@
+{
+ "points": 52699,
+ "fit_f025": 0.5845272206303725,
+ "wsm_band_aligned": {
+  "ridges_per_profile": 4.2326989126928405,
+  "ridge_at_line": 0.942883166663504,
+  "snap_f025": 0.7208865443367046,
+  "recovered_of_failing": 0.4358986069878968,
+  "broken_of_passing": 0.07654850019477989
+ },
+ "wsm_band_shifted": {
+  "ridges_per_profile": 3.861610277234862,
+  "ridge_at_line": 0.6842065314332341,
+  "snap_f025": 0.434486422892275,
+  "recovered_of_failing": 0.23859328613838776,
+  "broken_of_passing": 0.4262758083365797
+ },
+ "m7_aligned": {
+  "ridges_per_profile": 3.3689443822463425,
+  "ridge_at_line": 0.7532021480483501,
+  "snap_f025": 0.631131520522211,
+  "recovered_of_failing": 0.38250742178579583,
+  "broken_of_passing": 0.19215037008180755
+ },
+ "m7_shifted": {
+  "ridges_per_profile": 3.079071709140591,
+  "ridge_at_line": 0.5727622915045826,
+  "snap_f025": 0.4125125713960417,
+  "recovered_of_failing": 0.27362411509477047,
+  "broken_of_passing": 0.48876769250746654
+ }
+}

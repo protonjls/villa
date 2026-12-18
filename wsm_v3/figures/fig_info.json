@@ -1,0 +1,15 @@
+{
+ "line": 45,
+ "fit_f025_line": 0.6097,
+ "median_fit_f025_lines": 0.61025,
+ "points": 2913,
+ "dr": 19.800065994262695,
+ "fit_f025_points": 0.6096807415036045,
+ "xy_z0": 2944,
+ "xy_centre_yx": [
+  1459,
+  1689
+ ],
+ "xy_half": 256,
+ "xy_traced_points": 23
+}
