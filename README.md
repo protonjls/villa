@@ -16,6 +16,11 @@ gives f025 0.6050 / 0.6078 against the published 0.5986 / 0.5978 (seeds 1 / 2) a
 fibres on both seeds, at about 20% more jumps (1.27 / 1.33 against 1.06 / 1.11). It ran on a 40 GB MIG slice. See
 `spacing16/`.
 
+**What does not fix the remaining misses, 2026-12-18:** on spacing-16 NTW (seed 1), the dense-normals weight (300,
+1000) and the sym_dirichlet weight (2, 0.5) leave f025 within 0.003 and the short-window drift along the lines at
+0.38; lower sym_dirichlet makes held-out patches worse. Snapping each point to the nearest m7 ridge would raise f025
+by about 0.05 at most. See `short_scale/`.
+
 **Setup.** The PHerc0332 spiral evaluation kit, `https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/`,
 `repro/`: the frozen fit code `s1_f327248db2c1f694` (villa branch `pherc0332-repro-s1_f327`), the M6 recipe
 (`repro/recipes/M6/s{1,2}/{Va,Vb}/overrides.json`) and its dataset arm `dataset_tta_hub1030h_trim_aircrop_m1106`.

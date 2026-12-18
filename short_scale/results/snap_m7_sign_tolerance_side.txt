@@ -1,0 +1,33 @@
+profiles_N16_s1.npz
+  orig 0.6050
+  snap(o=-1*res*dr) 0.6563 rec 0.398 brk 0.175
+  snap(o=+1*res*dr) 0.5332 rec 0.183 brk 0.238
+  oracle(ridge within tol of line) 0.7670
+  res in (0.25,0.75) n=26074 prof@-10..+10 step5: 25 67 41 40 59
+  res in (-0.75,-0.25) n=29042 prof@-10..+10 step5: 49 49 39 77 25
+profiles_NTW_s1.npz
+  orig 0.5991
+  snap(o=-1*res*dr) 0.6551 rec 0.405 brk 0.178
+  snap(o=+1*res*dr) 0.5292 rec 0.185 brk 0.240
+  oracle(ridge within tol of line) 0.7670
+  res in (0.25,0.75) n=26805 prof@-10..+10 step5: 24 66 44 38 59
+  res in (-0.75,-0.25) n=29175 prof@-10..+10 step5: 48 49 40 76 25
+--- tolerance sensitivity and ridge side
+profiles_N16_s1.npz tol 0.15 (3.0 vx): orig 0.3969 snap 0.4320 gain +0.0351
+profiles_N16_s1.npz tol 0.2 (4.0 vx): orig 0.5080 snap 0.5606 gain +0.0526
+profiles_N16_s1.npz tol 0.25 (5.0 vx): orig 0.6050 snap 0.6563 gain +0.0514
+profiles_N16_s1.npz tol 0.3 (5.9 vx): orig 0.6870 snap 0.7251 gain +0.0381
+profiles_N16_s1.npz tol 0.35 (6.9 vx): orig 0.7526 snap 0.7727 gain +0.0201
+  |res| in (0.25,0.5] n=41586: nearest ridge to line (within 12 vx) on fit side 0.694; median |o0| 4.0 vx
+  |res| in (0.5,0.75] n=12808: nearest ridge to line (within 12 vx) on fit side 0.489; median |o0| 4.0 vx
+  |res| in (0.75,1.25] n=4465: nearest ridge to line (within 12 vx) on fit side 0.538; median |o0| 3.0 vx
+  |res|<=0.1 n=40985: median |o0| 2.0 vx, share |o0|<=2 0.676
+profiles_NTW_s1.npz tol 0.15 (3.0 vx): orig 0.3915 snap 0.4312 gain +0.0397
+profiles_NTW_s1.npz tol 0.2 (4.0 vx): orig 0.5026 snap 0.5595 gain +0.0569
+profiles_NTW_s1.npz tol 0.25 (4.9 vx): orig 0.5991 snap 0.6551 gain +0.0561
+profiles_NTW_s1.npz tol 0.3 (5.9 vx): orig 0.6806 snap 0.7239 gain +0.0432
+profiles_NTW_s1.npz tol 0.35 (6.9 vx): orig 0.7465 snap 0.7715 gain +0.0251
+  |res| in (0.25,0.5] n=42141: nearest ridge to line (within 12 vx) on fit side 0.690; median |o0| 3.0 vx
+  |res| in (0.5,0.75] n=13094: nearest ridge to line (within 12 vx) on fit side 0.495; median |o0| 4.0 vx
+  |res| in (0.75,1.25] n=4510: nearest ridge to line (within 12 vx) on fit side 0.559; median |o0| 3.0 vx
+  |res|<=0.1 n=40273: median |o0| 2.0 vx, share |o0|<=2 0.670

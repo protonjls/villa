@@ -1,0 +1,5 @@
+Vb_N16_s1_25k f025 0.6050 f05 0.8820 held_patches 0.7613 (597 eval patches, missing 0) held_off 0.1708 train_off 0.0684; model b5aed0b93b2d at 25000
+Vb_NW300_s1_25k f025 0.6072 f05 0.8833 held_patches 0.7586 (597 eval patches, missing 0) held_off 0.1627 train_off 0.0685; model 5c37a70588af at 25000
+Vb_NW1000_s1_25k f025 0.6059 f05 0.8821 held_patches 0.7525 (597 eval patches, missing 0) held_off 0.1616 train_off 0.0689; model 51880cb4c46e at 25000
+Vb_SD2_s1_25k f025 0.6029 f05 0.8801 held_patches 0.7397 (597 eval patches, missing 0) held_off 0.1739 train_off 0.0693; model c9e88c87e6ad at 25000
+Vb_SD05_s1_25k f025 0.6022 f05 0.8800 held_patches 0.7312 (597 eval patches, missing 0) held_off 0.1729 train_off 0.0694; model d6f9562f8fd2 at 25000
