@@ -48,6 +48,18 @@ translation removed (constant plus x and y, fitted to the residuals), the scores
 and 0.643 / 0.641 with it. The per-point difference between snapped and unsnapped fits has a translation of 0.2 voxels
 and a median size of 1.25 voxels (`results/attrib.txt`, `scripts/snap_attrib.py`).
 
+## Figures (seed 1)
+
+- `figures/lines.png`: f025 of each of the 51 lines without and with the snap.
+- `figures/strips.png`: three lines picked by rule (f025 gain closest to the 25th, 50th and 75th percentile of the
+  per-line gains), the middle 300 points of each, unrolled along the line's in-slice normal, over CT and the WSM band.
+  Red dashed = traced sheet, cyan = fit without the snap, yellow = with it. Fit position to first order: offset =
+  -residual x radial distance per winding.
+- `figures/xy_z3560.png`: 192 x 192 voxel XY crop at the middle line's median z, centred on it by rule; red circles =
+  traced points within 1 voxel of the slice.
+
+Made by `scripts/fig_snap.py` from the two fits' scored points.
+
 ## Limits
 
 - Window fits and two seeds. Whole-scroll fits are running; they also give the kit's held-out patch and fibre
