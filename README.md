@@ -27,6 +27,12 @@ f025 from 0.605 to 0.744 (m7 ridges 0.657), and WSM beats m7 there on every line
 over a whole line (0.135 against the fit's 0.605). See `wsm_v3/`. Fed to the fit as tracks (kit test window, two
 seeds), the WSM band leaves f025 where it is: 0.594 against 0.595 without tracks (`wsm_v3/tracks/`, 2026-12-19).
 
+**WSM v3 ridges as patch positions, 2026-12-19:** moving each kit patch vertex onto the nearest WSM v3 band ridge
+before the fit (at most 5 voxels along the patch normal, 0.74 on average) raises slice f025 on the kit test window from
+0.5942 / 0.5957 to 0.6250 / 0.6244 (seeds 1 / 2), better on 49 / 50 of the 51 lines, at about the same jumps (1.33 /
+1.33 against 1.30 / 1.25). It is not an offset toward the traced lines: the gain holds against lines moved onto the CT
+sheet peaks. Whole-scroll fits are running. See `wsm_v3/patch_snap/`.
+
 **Setup.** The PHerc0332 spiral evaluation kit, `https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/`,
 `repro/`: the frozen fit code `s1_f327248db2c1f694` (villa branch `pherc0332-repro-s1_f327`), the M6 recipe
 (`repro/recipes/M6/s{1,2}/{Va,Vb}/overrides.json`) and its dataset arm `dataset_tta_hub1030h_trim_aircrop_m1106`.

@@ -38,6 +38,7 @@ takes its tracks from the WSM band? On this setup, no.
 - So the band's advantage at the traced points does not reach the fit through tracks at the kit's track settings.
   Tested: one band threshold (128), one slab geometry, default track loss. Not tried: patches grown on the WSM band in
   place of the m7-grown patches (the fit's main same-winding supervision).
+  Moving the existing patches onto the WSM ridges instead does reach the fit: `../patch_snap/` (2026-12-19).
 
 ## Files
 
