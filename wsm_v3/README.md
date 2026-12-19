@@ -48,8 +48,8 @@ alignment with the trace goes (`scripts/snap_control.py`, `scripts/pool_lines.py
 - WSM has more ridges than m7 and more than one per winding, so a ridge near any position is more likely; the
   shifted control keeps that density and loses most of the gain (0.449), so the gain comes from where the ridges are.
 - This is a bound for moving points across the line, not a fit: it keeps the fit's winding assignment and only asks
-  whether a WSM ridge lies next to the fit's sheet. Whether a fit that takes its tracks or patches from the WSM band
-  does better has not been run.
+  whether a WSM ridge lies next to the fit's sheet. A fit that takes its tracks from the WSM band does not do better
+  (`tracks/`, 2026-12-19); patches grown on the band have not been run.
 
 ## Phase
 
@@ -86,4 +86,4 @@ fit in cyan. `figures/xy_z2944.png`: a 512 x 512 XY crop at z 2944 around that l
 
 `results/pooled_51.json` (pooled and per-line numbers), `results/slab_{lo,mid,hi}/` (`summary.json`, `lines.tsv`,
 `check_summary.json`, `snap_control.json`, `info.txt`), `scripts/` (job, scoring, pooling, control, figure,
-CPU-normalize change), `figures/`.
+CPU-normalize change), `figures/`, `tracks/` (WSM band as fit tracks).

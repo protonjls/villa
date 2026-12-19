@@ -1,0 +1,4 @@
+h tracks 424743 points 39781551 median_len 35 p90_len 231
+vx tracks 387529 points 13494632 median_len 16 p90_len 71
+vy tracks 387312 points 11130031 median_len 15 p90_len 56
+total tracks 1199584 points 64406214

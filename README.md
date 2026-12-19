@@ -24,7 +24,8 @@ by about 0.05 at most. See `short_scale/`.
 **Winding surface model v3, 2026-12-18:** on all 51 slice lines a ridge of WSM v3's surface band lies within 0.25
 winding of 94% of the traced points (m7 77%). Moving each spacing-16 fit point to the nearest WSM ridge would raise
 f025 from 0.605 to 0.744 (m7 ridges 0.657), and WSM beats m7 there on every line. Its phase is no winding coordinate
-over a whole line (0.135 against the fit's 0.605). See `wsm_v3/`.
+over a whole line (0.135 against the fit's 0.605). See `wsm_v3/`. Fed to the fit as tracks (kit test window, two
+seeds), the WSM band leaves f025 where it is: 0.594 against 0.595 without tracks (`wsm_v3/tracks/`, 2026-12-19).
 
 **Setup.** The PHerc0332 spiral evaluation kit, `https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/`,
 `repro/`: the frozen fit code `s1_f327248db2c1f694` (villa branch `pherc0332-repro-s1_f327`), the M6 recipe

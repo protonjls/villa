@@ -1,0 +1,57 @@
+{
+ "bbox_zyx": [
+  1600.0,
+  576.0,
+  384.0,
+  4700.0,
+  3455.0,
+  3839.0
+ ],
+ "tracks_before": 1372687,
+ "ingest": {
+  "ingested": 1199584,
+  "problems": 0,
+  "first_problems": [],
+  "fatal_error": null,
+  "keys": [
+   "cancelled",
+   "edges_imported",
+   "existing",
+   "fatal_error",
+   "ingested",
+   "notices",
+   "problems",
+   "uuids"
+  ]
+ },
+ "ingest_seconds": 1931.2,
+ "tracks_after": 2572271,
+ "new_tracks": 1199584,
+ "lost_tracks": 0,
+ "bounds_new_xyz": [
+  1199584,
+  570.0,
+  1024.0,
+  1600.0,
+  3468.0,
+  3188.0,
+  4698.0
+ ],
+ "bounds_old_xyz": [
+  1372687,
+  0.0,
+  656.0,
+  656.0,
+  3650.0,
+  3282.0,
+  8396.0
+ ],
+ "frame_factor_vs_L2": 1.0,
+ "old_in_window": 579258,
+ "new_inside_bbox": true,
+ "new_z_span_share": 0.999,
+ "resolve_seconds": 60.5,
+ "resolved": 1199584,
+ "uuids_sha256": "add56c2613ce3af45b46ac72a393be3307ceb644b9f6ae300da4469395570e40",
+ "ok": true
+}
