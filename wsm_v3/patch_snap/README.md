@@ -79,18 +79,22 @@ without the snap.
   0.017-0.053, and in seed 1 only 2 of the 597 patches lose more than half (`results/whole/held_breakdown.txt`).
 - Held fibres: 7 and 17 more of their 3,522 points on the wrong winding, mostly on two fibres that get worse in both
   seeds.
-- A possible reason for the held-patch drop that involves no winding error: the held patches are graph patches grown on
-  the m7 prediction and scored at their stored positions, and a patch quad counts only if the fit places it within 6
-  voxels of its target winding (`spiral-fitting/satisfaction_metrics.py`). A fit that follows WSM ridges 1-3 voxels
-  away from m7 can lose held area that way. This is not tested yet; a run that scores both fits against held patches
-  snapped the same way is queued. Until then the held drop counts as a cost of the snap, and the kit's promotion test,
-  which is strict about any measure getting worse, would not promote it.
+- Held-patch check (2026-12-21, seed 1, `results/whole/held_snap.txt`): the kit's held pass rerun on the two
+  finished checkpoints, once with the held-back patches at their stored positions (reproduces 0.7613 and 0.7317 and
+  both model hashes) and once with every patch, the held-back ones included, moved by the same snap. Against snapped
+  held patches the snapped fit scores 0.7762 and the unsnapped fit 0.7803 (-0.004; 214 patches gain, 228 lose).
+  A held quad counts only within 6 voxels of its target winding (`spiral-fitting/satisfaction_metrics.py`) and the
+  snap moves a target by at most 5 voxels, so most of the -0.030 is about where the held patches sit at the
+  few-voxel scale, not whole-winding errors. It is not simply that the stored positions favour the unsnapped fit:
+  that fit also scores higher against snapped held patches (0.7803 against 0.7613). On the kit's held measure as
+  published the drop stands, and the kit's promotion test, which is strict about any measure getting worse, would not
+  promote the snap. The held fibres are a winding measure and this check does not touch them.
 - Figures (seed 1, made as above): `figures/whole_s1/lines.png`, `figures/whole_s1/strips.png` (lines 2, 9 and 10 by
   the same rule), `figures/whole_s1/xy_z2822.png`.
 
 ## Limits
 
-- Two seeds per fit. The held-patch drop of the whole-scroll fits is not explained yet (see above).
+- Two seeds per fit; the held-patch check is seed 1 only.
 - One setting: search radius 5 voxels, band threshold 64, smoothing sigma 4 voxels.
 - WSM v3 was not held out from PHerc0332 (see `../`).
 - The runner refreshes the point and fibre links from the stored patch positions before the patches are loaded. Points
@@ -103,7 +107,8 @@ without the snap.
 line is the fit stage, the 799-patch line the held pass), `results/attrib.txt` (offset check),
 `results/overrides_Vb_snap_s1.json` (full config; seed 2 differs only in the seed).
 `results/whole/`: whole-scroll summaries, per-line f025 (`lines_Vb_none-s1.tsv` is the spacing-16 fit), the kit's
-TSCORE lines (`tscore.txt`), snap statistics and the held-patch breakdown. The whole-scroll fits ran
+TSCORE lines (`tscore.txt`), snap statistics, the held-patch breakdown and the held-patch check
+(`held_snap.txt`, made by `scripts/wt_held_snap.sh` and `scripts/held_snap_compare.py`). The whole-scroll fits ran
 `scripts/wt_fit_snap.sh` with `BBOX='640 720 540 8398 3270 3485'` and the spacing-16 overrides.
 `scripts/`: `wt_fit_snap.sh` (job: band copy, loader change, kit runner, scoring), `band_dense.py` (dense band
 window), `patch_snap.py` (the snap), `patch_snap_test.py` (known-answer test: a plane 2.7 voxels from a ridge lands

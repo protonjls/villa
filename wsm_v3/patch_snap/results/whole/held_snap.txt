@@ -1,0 +1,53 @@
+Kit runner held pass (0 steps) on the finished seed-1 checkpoints, job held-snap-b. N16 = flow spacing 16 without the snap (../../spacing16/), S16A = with the patch snap.
+P = held-back patches at their stored positions, H = every patch, the held-back ones included, moved by patch_snap.py (same settings as the fit).
+Sun Dec 20 20:41:12 EST 2026 HELD_PASS Vb_N16P_s1_25k ckpt N16_s1_Vb.ckpt snap_held 0
+Sun Dec 20 22:06:53 EST 2026 TSCORE Vb_N16P_s1_25k f025 0.6050 f05 0.8820 held_patches 0.7613 (597 eval patches, missing 0) held_off 0.1708 train_off 0.0684; model b5aed0b93b2d at 25000
+Sun Dec 20 22:07:02 EST 2026 HELD_PASS Vb_N16H_s1_25k ckpt N16_s1_Vb.ckpt snap_held 1
+Sun Dec 20 22:31:18 EST 2026 TSCORE Vb_N16H_s1_25k f025 0.6050 f05 0.8820 held_patches 0.7803 (597 eval patches, missing 0) held_off 0.1708 train_off 0.0684; model b5aed0b93b2d at 25000
+Sun Dec 20 22:31:28 EST 2026 HELD_PASS Vb_S16H_s1_25k ckpt S16A_s1_Vb.ckpt snap_held 1
+Sun Dec 20 22:49:39 EST 2026 TSCORE Vb_S16H_s1_25k f025 0.6399 f05 0.8905 held_patches 0.7762 (597 eval patches, missing 0) held_off 0.1787 train_off 0.0674; model 58f98346d3c2 at 25000
+Sun Dec 20 22:49:48 EST 2026 HELD_PASS Vb_S16P_s1_25k ckpt S16A_s1_Vb.ckpt snap_held 0
+Sun Dec 20 23:08:10 EST 2026 TSCORE Vb_S16P_s1_25k f025 0.6399 f05 0.8905 held_patches 0.7317 (597 eval patches, missing 0) held_off 0.1787 train_off 0.0674; model 58f98346d3c2 at 25000
+
+Per-patch compare (scripts/held_snap_compare.py):
+N16P: fraction 0.7613  frozen_area 167374800.0  satisfied_area 127422000.0  recomputed 0.7613
+N16H: fraction 0.7803  frozen_area 167374800.0  satisfied_area 130600800.0  recomputed 0.7803
+S16H: fraction 0.7762  frozen_area 167374800.0  satisfied_area 129917600.0  recomputed 0.7762
+S16P: fraction 0.7317  frozen_area 167374800.0  satisfied_area 122467600.0  recomputed 0.7317
+frozen_area equal P vs H for 597 of 597 patches
+S - N, stored held (S16P - N16P)
+  [-1.01,-0.50) patches    2 contribution -0.0013
+  [-0.50,-0.10) patches   70 contribution -0.0169
+  [-0.10,-0.01) patches  282 contribution -0.0237
+  [-0.01,+0.01) patches   91 contribution -0.0004
+  [+0.01,+0.10) patches  118 contribution +0.0077
+  [+0.10,+0.50) patches   33 contribution +0.0049
+  [+0.50,+1.01) patches    1 contribution +0.0001
+S - N, snapped held (S16H - N16H)
+  [-1.01,-0.50) patches    3 contribution -0.0026
+  [-0.50,-0.10) patches   48 contribution -0.0103
+  [-0.10,-0.01) patches  177 contribution -0.0104
+  [-0.01,+0.01) patches  155 contribution -0.0003
+  [+0.01,+0.10) patches  171 contribution +0.0122
+  [+0.10,+0.50) patches   41 contribution +0.0061
+  [+0.50,+1.01) patches    2 contribution +0.0013
+N: snapped - stored held (N16H - N16P)
+  [-1.01,-0.50) patches    1 contribution -0.0012
+  [-0.50,-0.10) patches   21 contribution -0.0040
+  [-0.10,-0.01) patches  106 contribution -0.0049
+  [-0.01,+0.01) patches  170 contribution +0.0002
+  [+0.01,+0.10) patches  249 contribution +0.0176
+  [+0.10,+0.50) patches   47 contribution +0.0112
+  [+0.50,+1.01) patches    3 contribution +0.0002
+S: snapped - stored held (S16H - S16P)
+  [-1.01,-0.50) patches    2 contribution -0.0013
+  [-0.50,-0.10) patches   21 contribution -0.0059
+  [-0.10,-0.01) patches   63 contribution -0.0024
+  [-0.01,+0.01) patches   82 contribution +0.0002
+  [+0.01,+0.10) patches  354 contribution +0.0332
+  [+0.10,+0.50) patches   71 contribution +0.0192
+  [+0.50,+1.01) patches    4 contribution +0.0015
+N16P: patches < 1% satisfied 6, > 99% satisfied 46
+N16H: patches < 1% satisfied 5, > 99% satisfied 43
+S16H: patches < 1% satisfied 3, > 99% satisfied 39
+S16P: patches < 1% satisfied 6, > 99% satisfied 15

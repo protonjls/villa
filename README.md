@@ -32,7 +32,8 @@ before the fit (at most 5 voxels along the patch normal, 0.74 on average) raises
 0.5942 / 0.5957 to 0.6250 / 0.6244 (seeds 1 / 2), better on 49 / 50 of the 51 lines, at about the same jumps (1.33 /
 1.33 against 1.30 / 1.25). It is not an offset toward the traced lines: the gain holds against lines moved onto the CT
 sheet peaks. On the whole scroll (2026-12-20) it raises f025 from 0.6050 / 0.6078 to 0.6399 / 0.6405, but held-back
-patches drop from 0.7613 / 0.7641 to 0.7317 / 0.7340; why is not settled yet. See `wsm_v3/patch_snap/`.
+patches drop from 0.7613 / 0.7641 to 0.7317 / 0.7340. With the held-back patches moved onto the ridges the same way,
+the snapped fit is within 0.004 of the unsnapped one (seed 1, 2026-12-21). See `wsm_v3/patch_snap/`.
 
 **Setup.** The PHerc0332 spiral evaluation kit, `https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/`,
 `repro/`: the frozen fit code `s1_f327248db2c1f694` (villa branch `pherc0332-repro-s1_f327`), the M6 recipe
