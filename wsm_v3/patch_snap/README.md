@@ -60,10 +60,37 @@ and a median size of 1.25 voxels (`results/attrib.txt`, `scripts/snap_attrib.py`
 
 Made by `scripts/fig_snap.py` from the two fits' scored points.
 
+## Whole scroll (2026-12-20)
+
+The same snap and fit over the kit's whole fit range, z 690-8395, with the kit runner's held pass and frozen scorer.
+Seeds 1 and 2, one 40 GB MIG slice per fit, about 4.8 h each. The band covers z 640-8398, so the snap now reaches
+every patch: 220 M of the 240 M vertices with a normal found a ridge, and the mean move is 1.45 voxels
+(`results/whole/patch_snap_whole.txt`). The base is the spacing-16 fit of `../../spacing16/`, which is this fit
+without the snap.
+
+| arm | f025 seed 1 / 2 | f05 seed 1 / 2 | jumps per 1000 points | held patches | held fibre off | train fibre off |
+|---|---|---|---|---|---|---|
+| no snap (`../../spacing16/`) | 0.6050 / 0.6078 | 0.8820 / 0.8829 | 1.27 / 1.33 | 0.7613 / 0.7641 | 0.1708 / 0.1667 | 0.0684 / 0.0690 |
+| WSM snap | 0.6399 / 0.6405 | 0.8905 / 0.8909 | 1.18 / 1.18 | 0.7317 / 0.7340 | 0.1787 / 0.1765 | 0.0674 / 0.0676 |
+
+- Slice lines: f025 +0.035 / +0.033; the kit README puts whole-scroll seed noise at about 0.002. Seed 1 is better on
+  50 of the 51 lines and in every umbilicus-radius and z bin (`results/whole/diag_*.txt`).
+- Held-back patches: -0.030 on both seeds. The loss is spread over the roll: every z band of held-patch centres loses
+  0.017-0.053, and in seed 1 only 2 of the 597 patches lose more than half (`results/whole/held_breakdown.txt`).
+- Held fibres: 7 and 17 more of their 3,522 points on the wrong winding, mostly on two fibres that get worse in both
+  seeds.
+- A possible reason for the held-patch drop that involves no winding error: the held patches are graph patches grown on
+  the m7 prediction and scored at their stored positions, and a patch quad counts only if the fit places it within 6
+  voxels of its target winding (`spiral-fitting/satisfaction_metrics.py`). A fit that follows WSM ridges 1-3 voxels
+  away from m7 can lose held area that way. This is not tested yet; a run that scores both fits against held patches
+  snapped the same way is queued. Until then the held drop counts as a cost of the snap, and the kit's promotion test,
+  which is strict about any measure getting worse, would not promote it.
+- Figures (seed 1, made as above): `figures/whole_s1/lines.png`, `figures/whole_s1/strips.png` (lines 2, 9 and 10 by
+  the same rule), `figures/whole_s1/xy_z2822.png`.
+
 ## Limits
 
-- Window fits and two seeds. Whole-scroll fits are running; they also give the kit's held-out patch and fibre
-  measures.
+- Two seeds per fit. The held-patch drop of the whole-scroll fits is not explained yet (see above).
 - One setting: search radius 5 voxels, band threshold 64, smoothing sigma 4 voxels.
 - WSM v3 was not held out from PHerc0332 (see `../`).
 - The runner refreshes the point and fibre links from the stored patch positions before the patches are loaded. Points
@@ -75,6 +102,9 @@ Made by `scripts/fig_snap.py` from the two fits' scored points.
 `results/lines_Vb_*.tsv` (per-line f025 and jumps), `results/patch_snap_lines.txt` (snap statistics: the 182,380-patch
 line is the fit stage, the 799-patch line the held pass), `results/attrib.txt` (offset check),
 `results/overrides_Vb_snap_s1.json` (full config; seed 2 differs only in the seed).
+`results/whole/`: whole-scroll summaries, per-line f025 (`lines_Vb_none-s1.tsv` is the spacing-16 fit), the kit's
+TSCORE lines (`tscore.txt`), snap statistics and the held-patch breakdown. The whole-scroll fits ran
+`scripts/wt_fit_snap.sh` with `BBOX='640 720 540 8398 3270 3485'` and the spacing-16 overrides.
 `scripts/`: `wt_fit_snap.sh` (job: band copy, loader change, kit runner, scoring), `band_dense.py` (dense band
 window), `patch_snap.py` (the snap), `patch_snap_test.py` (known-answer test: a plane 2.7 voxels from a ridge lands
 within 0.3 voxels; holes kept; taper at the ridge's edge; cache; constant shift), `snap_attrib.py`. The published

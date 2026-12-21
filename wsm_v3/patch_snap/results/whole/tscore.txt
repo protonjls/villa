@@ -1,0 +1,4 @@
+n16b-fit-N16-s1 TSCORE Vb_N16_s1_25k f025 0.6050 f05 0.8820 held_patches 0.7613 (597 eval patches, missing 0) held_off 0.1708 train_off 0.0684; model b5aed0b93b2d at 25000
+n16b-fit-N16-s2 TSCORE Vb_N16_s2_25k f025 0.6078 f05 0.8829 held_patches 0.7641 (597 eval patches, missing 0) held_off 0.1667 train_off 0.0690; model cc1afc790cfa at 25000
+wsa-snap-s1 TSCORE Vb_S16A_s1_25k f025 0.6399 f05 0.8905 held_patches 0.7317 (597 eval patches, missing 0) held_off 0.1787 train_off 0.0674; model 58f98346d3c2 at 25000
+wsa-snap-s2 TSCORE Vb_S16A_s2_25k f025 0.6405 f05 0.8909 held_patches 0.7340 (597 eval patches, missing 0) held_off 0.1765 train_off 0.0676; model 3360857b29e9 at 25000
