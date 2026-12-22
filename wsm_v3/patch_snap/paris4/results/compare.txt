@@ -1,0 +1,19 @@
+t 0.1 {'B_s1': 0.5077, 'B_s2': 0.5197, 'S_s1': 0.4923, 'S_s2': 0.4751}
+t 0.15 {'B_s1': 0.6518, 'B_s2': 0.6415, 'S_s1': 0.6072, 'S_s2': 0.6226}
+t 0.2 {'B_s1': 0.717, 'B_s2': 0.7204, 'S_s1': 0.681, 'S_s2': 0.6964}
+t 0.25 {'B_s1': 0.7684, 'B_s2': 0.7719, 'S_s1': 0.753, 'S_s2': 0.7547}
+t 0.3 {'B_s1': 0.8045, 'B_s2': 0.8062, 'S_s1': 0.8027, 'S_s2': 0.8027}
+t 0.4 {'B_s1': 0.8611, 'B_s2': 0.8559, 'S_s1': 0.8508, 'S_s2': 0.8593}
+t 0.5 {'B_s1': 0.8919, 'B_s2': 0.8971, 'S_s1': 0.8851, 'S_s2': 0.8937}
+S_s1 - B_s1 f025 diff -0.0154 points -9 bootstrap 95% [-0.0498, 0.0208] P(<0) 0.794 collections up/down 14 16 worst [(-4, 'rel:296'), (-3, 'rel:11'), (-3, 'rel:16'), (-3, 'rel:17'), (-2, 'rel:152')] best [(2, 'rel:117'), (3, 'rel:116'), (3, 'rel:302'), (3, 'rel:39')]
+S_s2 - B_s2 f025 diff -0.0172 points -10 bootstrap 95% [-0.0448, 0.0079] P(<0) 0.898 collections up/down 10 15 worst [(-4, 'rel:16'), (-3, 'rel:27'), (-2, 'rel:18'), (-2, 'rel:289'), (-1, 'rel:105')] best [(1, 'rel:45'), (1, 'rel:9'), (2, 'rel:117'), (2, 'rel:39')]
+B_s2 - B_s1 f025 diff 0.0034 points 2 bootstrap 95% [-0.0146, 0.0234] P(<0) 0.345 collections up/down 8 8 worst [(-2, 'rel:152'), (-1, 'abs:1'), (-1, 'rel:113'), (-1, 'rel:237'), (-1, 'rel:295')] best [(1, 'rel:300'), (1, 'rel:44'), (2, 'rel:116'), (3, 'rel:79')]
+S_s2 - S_s1 f025 diff 0.0017 points 1 bootstrap 95% [-0.0298, 0.0308] P(<0) 0.442 collections up/down 13 18 worst [(-3, 'rel:302'), (-2, 'rel:295'), (-1, 'rel:105'), (-1, 'rel:112'), (-1, 'rel:113')] best [(2, 'rel:9'), (3, 'rel:11'), (3, 'rel:296'), (3, 'rel:79')]
+seed mean diff -0.0163 bootstrap 95% [-0.0433, 0.0108] P(<0) 0.878
+B_s1 signed residual mean -0.0661 median -0.0435 std(clipped .5) 0.2195
+B_s2 signed residual mean -0.0792 median -0.0492 std(clipped .5) 0.2159
+S_s1 signed residual mean -0.0390 median -0.0447 std(clipped .5) 0.2297
+S_s2 signed residual mean -0.0451 median -0.0462 std(clipped .5) 0.2239
+residual correlation B1-B2 0.929 S1-S2 0.785 B1-S1 0.731
+S_s1 - B_s1 fibre off diff -0.0013 bootstrap 95% [-0.0043, 0.0016]
+S_s2 - B_s2 fibre off diff 0.0004 bootstrap 95% [-0.0020, 0.0029]

@@ -1,0 +1,8 @@
+full: infer rc=0 in 6843 s; [Stage1 done] inferred=12646 empty_skipped=45 surfaces=0 band_merged=18867 q_merged=2945
+28G	<job tmp>/full/fields.zarr/band
+{"chunks_seen": 21411, "chunks_used": 21411, "shape": [2080, 6032, 5992], "origin": [13960, 1340, 1468], "zarr_shape": [18946, 8174, 8174], "chunks": [128, 128, 128], "sample_nonzero_share_z_mid": 0.5045547024680122}
+patches 5652 vertices 25406465, in the window 10423435: mean move 1.21 voxels, unmoved 0.092, histogram of moves 0-6 by 1: [5094721, 3085079, 1580102, 613108, 50425, 0], 390 s
+relative_windings.json 537 points; share with band >= 64 within 2 voxels, displaced radially by {-8: 0.453, -4: 0.7, 0: 0.981, 4: 0.892, 8: 0.529}
+abs_winding.json 50 points; share with band >= 64 within 2 voxels, displaced radially by {-8: 0.3, -4: 0.68, 0: 1.0, 4: 0.82, 8: 0.44}
+same_windings.json 224 points; share with band >= 64 within 2 voxels, displaced radially by {-8: 0.674, -4: 0.857, 0: 1.0, 4: 0.942, 8: 0.768}
+full: dense + snap in 995 s

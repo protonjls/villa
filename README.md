@@ -41,6 +41,10 @@ the wrong winding (1033 / 1046 against 825 / 835 of 20,930). A check that needs 
 across windings 5-60 over the whole fit range, has 42% more contrast with the snap (seed 1), also in the third of the
 scroll WSM v3 was not trained on. See `wsm_v3/patch_snap/`.
 
+**Patch snap on a second scroll, 2026-12-22:** on PHercParis4 (z 14000-16000, above WSM v3's training cut) the snap again
+makes the fit follow the sheets better (CT contrast 8.96 / 8.92 to 11.31 / 11.92), but agreement with held-out human winding
+annotations does not improve (0.768 / 0.772 without the snap, 0.753 / 0.755 with it). See `wsm_v3/patch_snap/paris4/`.
+
 **Setup.** The PHerc0332 spiral evaluation kit, `https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/`,
 `repro/`: the frozen fit code `s1_f327248db2c1f694` (villa branch `pherc0332-repro-s1_f327`), the M6 recipe
 (`repro/recipes/M6/s{1,2}/{Va,Vb}/overrides.json`) and its dataset arm `dataset_tta_hub1030h_trim_aircrop_m1106`.

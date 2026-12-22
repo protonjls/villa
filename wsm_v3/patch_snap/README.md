@@ -8,6 +8,11 @@ f025 from 0.605 / 0.608 to 0.640 / 0.641, and to 0.647 / 0.647 with a higher pat
 held-back patch score. A check on the CT itself shows the snapped fit following the sheets more steadily over the whole
 fit range, including the third of the scroll WSM v3 was not trained on.
 
+**Second scroll, 2026-12-22 (`paris4/`):** on PHercParis4, above WSM v3's training cut, the snapped fits also follow the
+sheets better (CT contrast +26% / +34%, seeds 1 / 2), but agreement with held-out human winding annotations does not
+improve (0.753 / 0.755 against 0.768 / 0.772 without the snap). By the rule set before that test, the gain in winding
+accuracy measured here on PHerc0332 is not confirmed on a second scroll.
+
 ## Setup
 
 - Fit: as in `../tracks/`: villa `a833ac554` spiral-fitting with the kit runner, the kit's base fit NTW at flow
@@ -171,6 +176,7 @@ value within 10 voxels of the surface. Plan and decision rule were written befor
 
 ## Limits
 
+- The f025 gain is measured on one scroll. It did not repeat on PHercParis4 (`paris4/`).
 - Two seeds per fit; each held-patch check is one seed (seed 1 at weight 8, seed 2 at weight 32).
 - One snap setting: search radius 5 voxels, band threshold 64, smoothing sigma 4 voxels. Patch weights 8, 16 and 32.
 - WSM v3's training sources include PHerc0332 below z 5598, where all 51 lines lie (see `../`).
