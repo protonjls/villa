@@ -1,7 +1,7 @@
 # PHerc0332 spiral fit: a finer flow lattice than the M6 recipe's 32 raises slice f025 by up to about 0.025, at more one-winding jumps
 
-Written by Claude Opus 5.5 (Anthropic), running as a coding agent under Junlong Shen's direction. Everything in this
-folder (text, numbers, figures, scripts) is model output; treat it as a proposal to verify.
+Written by Claude Opus 5.5 and, from 2026-12-22 on, Claude Opus 5.6 (Anthropic), running as a coding agent under
+Junlong Shen's direction. Everything in this folder (text, numbers, figures, scripts) is model output; treat it as a proposal to verify.
 
 **Follow-up, 2026-12-04:** the kit team made spacing 20 their base fit FR20 on villa main. On that benchmark the gain
 comes from the fine flow lattice, not from the coarse lattice that moves with it (coarse factor 4 or 10 instead of 6:
@@ -34,6 +34,12 @@ before the fit (at most 5 voxels along the patch normal, 0.74 on average) raises
 sheet peaks. On the whole scroll (2026-12-20) it raises f025 from 0.6050 / 0.6078 to 0.6399 / 0.6405, but held-back
 patches drop from 0.7613 / 0.7641 to 0.7317 / 0.7340. With the held-back patches moved onto the ridges the same way,
 the snapped fit is within 0.004 of the unsnapped one (seed 1, 2026-12-21). See `wsm_v3/patch_snap/`.
+
+**Patch weight and a CT check, 2026-12-22:** with the patches on the ridges, patch radius weight 32 instead of 8 raises
+f025 to 0.6468 / 0.6468; without the snap it adds only 0.002 / 0.001. It puts about 25% more training-fibre points on
+the wrong winding (1033 / 1046 against 825 / 835 of 20,930). A check that needs no traced lines, the mean CT profile
+across windings 5-60 over the whole fit range, has 42% more contrast with the snap (seed 1), also in the third of the
+scroll WSM v3 was not trained on. See `wsm_v3/patch_snap/`.
 
 **Setup.** The PHerc0332 spiral evaluation kit, `https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/`,
 `repro/`: the frozen fit code `s1_f327248db2c1f694` (villa branch `pherc0332-repro-s1_f327`), the M6 recipe

@@ -1,0 +1,26 @@
+none_w8_s1 train: off 831 of 20930 points, 172 fibres, equal-fibre rate 0.0684
+none_w8_s1 held: off 480 of 3522 points, 22 fibres, equal-fibre rate 0.1708
+none_w8_s2 train: off 842 of 20930 points, 172 fibres, equal-fibre rate 0.0690
+none_w8_s2 held: off 466 of 3522 points, 22 fibres, equal-fibre rate 0.1667
+none_w32_s1 train: off 1004 of 20930 points, 172 fibres, equal-fibre rate 0.0755
+none_w32_s1 held: off 491 of 3522 points, 22 fibres, equal-fibre rate 0.1629
+snap_w8_s1 train: off 825 of 20930 points, 172 fibres, equal-fibre rate 0.0674
+snap_w8_s1 held: off 487 of 3522 points, 22 fibres, equal-fibre rate 0.1787
+snap_w8_s2 train: off 835 of 20930 points, 172 fibres, equal-fibre rate 0.0676
+snap_w8_s2 held: off 483 of 3522 points, 22 fibres, equal-fibre rate 0.1765
+snap_w16_s1 train: off 898 of 20930 points, 172 fibres, equal-fibre rate 0.0698
+snap_w16_s1 held: off 494 of 3522 points, 22 fibres, equal-fibre rate 0.1782
+snap_w32_s1 train: off 1033 of 20930 points, 172 fibres, equal-fibre rate 0.0750
+snap_w32_s1 held: off 495 of 3522 points, 22 fibres, equal-fibre rate 0.1732
+snap_w32_s2 train: off 1046 of 20930 points, 172 fibres, equal-fibre rate 0.0760
+snap_w32_s2 held: off 498 of 3522 points, 22 fibres, equal-fibre rate 0.1743
+snap_w32_s1 against snap_w8_s1, train: worse on 65 fibres, better on 9, equal on 98
+snap_w32_s1 against snap_w8_s1, held: worse on 10 fibres, better on 8, equal on 4
+snap_w32_s2 against snap_w8_s2, train: worse on 60 fibres, better on 10, equal on 102
+snap_w32_s2 against snap_w8_s2, held: worse on 11 fibres, better on 5, equal on 6
+none_w32_s1 against none_w8_s1, train: worse on 68 fibres, better on 15, equal on 89
+none_w32_s1 against none_w8_s1, held: worse on 9 fibres, better on 8, equal on 5
+none_w8_s2 against none_w8_s1, train: worse on 34 fibres, better on 22, equal on 116
+none_w8_s2 against none_w8_s1, held: worse on 7 fibres, better on 11, equal on 4
+none_w32_s2 train: off 999 of 20930 points, 172 fibres, equal-fibre rate 0.0748
+none_w32_s2 held: off 500 of 3522 points, 22 fibres, equal-fibre rate 0.1637

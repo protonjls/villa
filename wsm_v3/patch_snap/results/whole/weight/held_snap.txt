@@ -1,0 +1,16 @@
+Kit runner held pass (0 steps) on the finished seed-2 checkpoints, job held-snap-d. S16A = patch snap, weight 8 (passes S16*); S16R32 = patch snap, weight 32 (passes R32*).
+P = held-back patches at their stored positions, H = every patch, the held-back ones included, moved by patch_snap.py (same settings as the fit).
+Mon Dec 21 17:10:53 EST 2026 HELD_PASS Vb_R32P_s2_25k ckpt S16R32_s2_Vb.ckpt snap_held 0
+Mon Dec 21 18:38:34 EST 2026 TSCORE Vb_R32P_s2_25k f025 0.6468 f05 0.8981 held_patches 0.7446 (597 eval patches, missing 0) held_off 0.1743 train_off 0.0760; model dc1f9611423c at 25000
+Mon Dec 21 18:38:45 EST 2026 HELD_PASS Vb_R32H_s2_25k ckpt S16R32_s2_Vb.ckpt snap_held 1
+Mon Dec 21 19:04:55 EST 2026 TSCORE Vb_R32H_s2_25k f025 0.6468 f05 0.8981 held_patches 0.7887 (597 eval patches, missing 0) held_off 0.1743 train_off 0.0760; model dc1f9611423c at 25000
+Mon Dec 21 19:05:06 EST 2026 HELD_PASS Vb_S16H_s2_25k ckpt S16A_s2_Vb.ckpt snap_held 1
+Mon Dec 21 19:23:51 EST 2026 TSCORE Vb_S16H_s2_25k f025 0.6405 f05 0.8909 held_patches 0.7742 (597 eval patches, missing 0) held_off 0.1765 train_off 0.0676; model 3360857b29e9 at 25000
+Mon Dec 21 19:24:01 EST 2026 HELD_PASS Vb_S16P_s2_25k ckpt S16A_s2_Vb.ckpt snap_held 0
+Mon Dec 21 19:42:33 EST 2026 TSCORE Vb_S16P_s2_25k f025 0.6405 f05 0.8909 held_patches 0.7340 (597 eval patches, missing 0) held_off 0.1765 train_off 0.0676; model 3360857b29e9 at 25000
+
+Seed-2 control without the snap in the fit, job held-snap-e: N16R32 = no snap, weight 32 (passes N32*).
+Tue Dec 22 02:25:39 EST 2026 HELD_PASS Vb_N32P_s2_25k ckpt N16R32_s2_Vb.ckpt snap_held 0
+Tue Dec 22 03:47:39 EST 2026 TSCORE Vb_N32P_s2_25k f025 0.6085 f05 0.8857 held_patches 0.7692 (597 eval patches, missing 0) held_off 0.1637 train_off 0.0748; model 24542cb37155 at 25000
+Tue Dec 22 03:47:49 EST 2026 HELD_PASS Vb_N32H_s2_25k ckpt N16R32_s2_Vb.ckpt snap_held 1
+Tue Dec 22 04:16:33 EST 2026 TSCORE Vb_N32H_s2_25k f025 0.6085 f05 0.8857 held_patches 0.7872 (597 eval patches, missing 0) held_off 0.1637 train_off 0.0748; model 24542cb37155 at 25000

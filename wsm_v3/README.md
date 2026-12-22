@@ -1,7 +1,7 @@
 # Winding surface model v3 on the 51 PHerc0332 slice lines: the surface band marks the traced sheets better than m7; the phase is no winding coordinate over a whole line
 
-Written by Claude Opus 5.5 (Anthropic), running as a coding agent under Junlong Shen's direction. Everything in this
-folder (text, numbers, figures, scripts) is model output; treat it as a proposal to verify.
+Written by Claude Opus 5.5 and, from 2026-12-22 on, Claude Opus 5.6 (Anthropic), running as a coding agent under
+Junlong Shen's direction. Everything in this folder (text, numbers, figures, scripts) is model output; treat it as a proposal to verify.
 
 **Question.** bruniss's winding surface model v3 (WSM v3, `scrollprize/winding_surface_model_v3` @ `c465422e`,
 released 2026-12-18) predicts a surface band, a phase field and normals. How well do its band and phase match the
@@ -76,9 +76,11 @@ fit in cyan. `figures/xy_z2944.png`: a 512 x 512 XY crop at z 2944 around that l
 
 ## Caveats
 
-- WSM v3's training data: bruniss says it was not trained on the top third of any scroll; all 51 lines are below
-  that (z <= 4400 of 8398). We could not tell whether PHerc0332 regions are in its pseudo-sheet or horizontal-fibre
-  caches (villa `4aedfb258` config `atlas_joint_192_v14_hfiber` lists `s3_sd2_traced`), so treat this as not held out.
+- WSM v3's training data: the training code (villa `4aedfb258`, `atlas_surface/`) drops everything above two thirds of
+  each scroll's z range, and bruniss confirmed on Discord that v3 follows this. For PHerc0332 the cut is z 5598; all 51
+  lines are below it (z <= 4400 of 8398). `build_hfiber_cache_gpu.py` lists PHerc0332 cubes of this CT volume among the
+  pseudo-sheet and fibre sources, so the lines are not held out. (Corrected 2026-12-22; this read "could not tell".)
+  `patch_snap/` has a CT check that includes the part above the cut.
 - One inference per slab with the options above. m7 is the kit's published `predictions/m7_tta_prob_u8`.
 - The local CPU-normalize change above.
 

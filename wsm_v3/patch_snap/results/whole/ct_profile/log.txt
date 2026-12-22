@@ -1,0 +1,38 @@
+N16: dr 19.800 z [690,8395)
+S16A: dr 19.185 z [690,8395)
+N16R32s2: dr 19.577 z [690,8395)
+slab 6 z 768-896: chunks fetched 961 (absent 789), fetch 12 s, total 13 s, points N16 136087 S16A 143781 N16R32s2 128409 shift3 141439 jitter2 143975
+slab 11 z 1408-1536: chunks fetched 1922 (absent 1470), fetch 16 s, total 17 s, points N16 380615 S16A 388483 N16R32s2 395494 shift3 384681 jitter2 388395
+slab 16 z 2048-2176: chunks fetched 2883 (absent 2155), fetch 15 s, total 16 s, points N16 415277 S16A 424736 N16R32s2 422404 shift3 424670 jitter2 424853
+slab 21 z 2688-2816: chunks fetched 3844 (absent 2835), fetch 15 s, total 16 s, points N16 426316 S16A 422809 N16R32s2 419045 shift3 421758 jitter2 422778
+slab 26 z 3328-3456: chunks fetched 4805 (absent 3521), fetch 14 s, total 15 s, points N16 440174 S16A 436160 N16R32s2 431629 shift3 435675 jitter2 436179
+slab 31 z 3968-4096: chunks fetched 5766 (absent 4192), fetch 14 s, total 15 s, points N16 408256 S16A 404274 N16R32s2 407045 shift3 400646 jitter2 404331
+slab 36 z 4608-4736: chunks fetched 6727 (absent 4852), fetch 15 s, total 16 s, points N16 411288 S16A 411880 N16R32s2 409038 shift3 408718 jitter2 411921
+slab 41 z 5248-5376: chunks fetched 7688 (absent 5517), fetch 15 s, total 16 s, points N16 440083 S16A 429259 N16R32s2 434208 shift3 431035 jitter2 429317
+slab 46 z 5888-6016: chunks fetched 8649 (absent 6177), fetch 17 s, total 18 s, points N16 394041 S16A 387655 N16R32s2 400659 shift3 387746 jitter2 387743
+slab 51 z 6528-6656: chunks fetched 9610 (absent 6830), fetch 16 s, total 17 s, points N16 362937 S16A 366061 N16R32s2 348948 shift3 363876 jitter2 365986
+slab 56 z 7168-7296: chunks fetched 10571 (absent 7487), fetch 18 s, total 19 s, points N16 395464 S16A 400633 N16R32s2 394175 shift3 397967 jitter2 400801
+slab 61 z 7808-7936: chunks fetched 11532 (absent 8132), fetch 16 s, total 16 s, points N16 375127 S16A 373275 N16R32s2 369337 shift3 369847 jitter2 373300
+slab 66 z 8448-8576: chunks fetched 12493 (absent 9093), fetch 10 s, total 11 s, points N16 0 S16A 0 N16R32s2 0 shift3 0 jitter2 0
+forward(inverse) worst error over the points used before any drop 0.3369 voxels; dropped above 0.1
+forward(inverse) N16: counts per bin [0, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2]+ = [4516319, 50613, 16616, 2117, 265, 13, 0, 0, 0]; share above 0.1: 6.06e-05; worst 0.2988; worst outside the fit z range 0.1255
+forward(inverse) S16A: counts per bin [0, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2]+ = [4520702, 49354, 16710, 2240, 249, 11, 0, 0, 0]; share above 0.1: 5.67e-05; worst 0.3369; worst outside the fit z range 0.0635
+forward(inverse) N16R32s2: counts per bin [0, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2]+ = [4507336, 39924, 12216, 915, 111, 0, 0, 0, 0]; share above 0.1: 2.43e-05; worst 0.1677; worst outside the fit z range 0.3872
+pooled A, all: N16 8.39 (n 4585665, peak at +1)  S16A 11.89 (n 4589006, peak at +1)  N16R32s2 7.92 (n 4560391, peak at +1)  shift3 11.96 (n 4568058, peak at -2)  jitter2 7.88 (n 4589579, peak at +1)
+pooled A, traced z range: N16 9.47 (n 1690023, peak at +1)  S16A 13.60 (n 1687979, peak at +1)  N16R32s2 8.79 (n 1680123, peak at +1)  shift3 13.63 (n 1682749, peak at -2)  jitter2 8.86 (n 1688141, peak at +1)
+pooled A, outside it: N16 7.98 (n 2895642, peak at +1)  S16A 10.89 (n 2901027, peak at +1)  N16R32s2 7.47 (n 2880268, peak at +1)  shift3 10.99 (n 2885309, peak at -2)  jitter2 7.51 (n 2901438, peak at +1)
+blocks S16A > N16, all: 131 of 144; median difference +2.68, relative +26.0%
+blocks S16A > N16, traced z range: 43 of 48; median difference +3.57, relative +32.2%
+blocks S16A > N16, outside it: 88 of 96; median difference +2.23, relative +24.3%
+blocks N16R32s2 > N16, all: 48 of 144; median difference -0.47, relative -4.8%
+blocks N16R32s2 > N16, traced z range: 16 of 48; median difference -0.64, relative -4.8%
+blocks N16R32s2 > N16, outside it: 32 of 96; median difference -0.42, relative -4.7%
+blocks shift3 > S16A, all: 84 of 144; median difference +0.01, relative +0.0%
+blocks shift3 > S16A, traced z range: 28 of 48; median difference +0.00, relative +0.0%
+blocks shift3 > S16A, outside it: 56 of 96; median difference +0.01, relative +0.1%
+blocks jitter2 > S16A, all: 8 of 144; median difference -3.50, relative -28.5%
+blocks jitter2 > S16A, traced z range: 2 of 48; median difference -4.55, relative -30.7%
+blocks jitter2 > S16A, outside it: 6 of 96; median difference -3.09, relative -27.6%
+picture traced: winding 17 z 2112 theta 3.142 centre 2121,2536
+picture outside: winding 52 z 5312 theta 3.142 centre 2022,3114
+done

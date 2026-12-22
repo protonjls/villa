@@ -1,0 +1,10 @@
+wsr-r16-s1 TSCORE Va_S16R16_s1_10k f025 0.5995 f05 0.8776 held_patches 0.7192 (597 eval patches, missing 0) held_off 0.1940 train_off 0.0779; model a9dc45b8c0b1 at 10000
+wsr-r16-s1 TSCORE Vb_S16R16_s1_25k f025 0.6447 f05 0.8950 held_patches 0.7357 (597 eval patches, missing 0) held_off 0.1782 train_off 0.0698; model f70851db4111 at 25000
+wsr-r32-s1 TSCORE Va_S16R32_s1_10k f025 0.6005 f05 0.8786 held_patches 0.7213 (597 eval patches, missing 0) held_off 0.1930 train_off 0.0824; model 436429a8c244 at 10000
+wsr-r32-s1 TSCORE Vb_S16R32_s1_25k f025 0.6468 f05 0.8981 held_patches 0.7413 (597 eval patches, missing 0) held_off 0.1732 train_off 0.0750; model bf880be38872 at 25000
+wsr-r32-s2 TSCORE Va_S16R32_s2_10k f025 0.6006 f05 0.8789 held_patches 0.7262 (597 eval patches, missing 0) held_off 0.1904 train_off 0.0825; model 85c1b7e681b0 at 10000
+wsr-r32-s2 TSCORE Vb_S16R32_s2_25k f025 0.6468 f05 0.8981 held_patches 0.7446 (597 eval patches, missing 0) held_off 0.1743 train_off 0.0760; model dc1f9611423c at 25000
+wsn-r32-s1 TSCORE Va_N16R32_s1_10k f025 0.5714 f05 0.8659 held_patches 0.7444 (597 eval patches, missing 0) held_off 0.1902 train_off 0.0842; model be22400f91ba at 10000
+wsn-r32-s1 TSCORE Vb_N16R32_s1_25k f025 0.6071 f05 0.8850 held_patches 0.7715 (597 eval patches, missing 0) held_off 0.1629 train_off 0.0755; model f01ccaaf83c3 at 25000
+wsn-r32-s2 TSCORE Va_N16R32_s2_10k f025 0.5750 f05 0.8673 held_patches 0.7424 (597 eval patches, missing 0) held_off 0.1905 train_off 0.0823; model 9d26d3e993f9 at 10000
+wsn-r32-s2 TSCORE Vb_N16R32_s2_25k f025 0.6085 f05 0.8857 held_patches 0.7692 (597 eval patches, missing 0) held_off 0.1637 train_off 0.0748; model 24542cb37155 at 25000

@@ -1,0 +1,12 @@
+above z 5598 (not in WSM v3 training): slabs z 5888-6016, 6528-6656, 7168-7296, 7808-7936
+  pooled A: N16 7.63  S16A 10.70  N16R32s2 6.95  shift3 10.77  jitter2 7.25
+  blocks S16A > N16: 46 of 48; median relative +25.9%
+  blocks N16R32s2 > N16: 18 of 48; median relative -5.5%
+  blocks shift3 > S16A: 28 of 48; median relative +0.1%
+  blocks jitter2 > S16A: 1 of 48; median relative -29.3%
+below z 5598: slabs z 768-896, 1408-1536, 2048-2176, 2688-2816, 3328-3456, 3968-4096, 4608-4736, 5248-5376
+  pooled A: N16 8.77  S16A 12.48  N16R32s2 8.39  shift3 12.56  jitter2 8.19
+  blocks S16A > N16: 85 of 96; median relative +26.0%
+  blocks N16R32s2 > N16: 30 of 96; median relative -4.2%
+  blocks shift3 > S16A: 56 of 96; median relative +0.0%
+  blocks jitter2 > S16A: 7 of 96; median relative -27.7%
