@@ -1,0 +1,7 @@
+{
+ "z_begin": 14000,
+ "z_end": 16000,
+ "input_use_fibers": false,
+ "optimizer_random_seed": 1,
+ "model_flow_voxel_resolution": 32
+}

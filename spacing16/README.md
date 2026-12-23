@@ -44,8 +44,9 @@ kit's `fr20/` README uses.
    16607-18978 s in three runs on the 3g.40gb slice; NTW took 21004-22005 s on the smaller 2g.20gb slice, so the
    two are not comparable.
 
-Not checked: the kit's promotion tool; whether spacing 16 fits in 20 GB or in 12 GB; rendered meshes; other
-scrolls; spacing 16 with other smoothing or learning-rate settings.
+Second scroll (2026-12-23): 16 against 32 on PHercParis4, in `paris4/`.
+
+Not checked: the kit's promotion tool; whether spacing 16 fits in 20 GB or in 12 GB; rendered meshes; spacing 16 with other smoothing or learning-rate settings.
 
 ## Files
 

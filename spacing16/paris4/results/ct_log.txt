@@ -1,0 +1,31 @@
+L32_s1: dr 15.812 z [14000,16000)
+L32_s2: dr 15.741 z [14000,16000)
+B_s1: dr 15.826 z [14000,16000)
+B_s2: dr 15.805 z [14000,16000)
+slab 110 z 14080-14208: chunks fetched 4096 (absent 2753), fetch 38 s, total 40 s, points L32_s1 804342 L32_s2 809505 B_s1 804952 B_s2 804223 shift3 804909 jitter2 804869
+slab 112 z 14336-14464: chunks fetched 8192 (absent 5532), fetch 39 s, total 40 s, points L32_s1 809671 L32_s2 810930 B_s1 803021 B_s2 804669 shift3 801516 jitter2 803137
+slab 114 z 14592-14720: chunks fetched 12288 (absent 8352), fetch 38 s, total 39 s, points L32_s1 802161 L32_s2 800592 B_s1 801266 B_s2 798772 shift3 800416 jitter2 801080
+slab 116 z 14848-14976: chunks fetched 16384 (absent 11212), fetch 35 s, total 37 s, points L32_s1 773045 L32_s2 768511 B_s1 769819 B_s2 768212 shift3 767933 jitter2 769957
+slab 118 z 15104-15232: chunks fetched 20480 (absent 14057), fetch 36 s, total 38 s, points L32_s1 775585 L32_s2 776610 B_s1 768278 B_s2 769453 shift3 766527 jitter2 768245
+slab 120 z 15360-15488: chunks fetched 24576 (absent 16911), fetch 37 s, total 38 s, points L32_s1 767315 L32_s2 769340 B_s1 753599 B_s2 753830 shift3 751418 jitter2 753478
+slab 122 z 15616-15744: chunks fetched 28672 (absent 19783), fetch 36 s, total 37 s, points L32_s1 745035 L32_s2 744174 B_s1 737959 B_s2 736880 shift3 737351 jitter2 737968
+slab 124 z 15872-16000: chunks fetched 32768 (absent 22693), fetch 37 s, total 38 s, points L32_s1 742847 L32_s2 740613 B_s1 734174 B_s2 733257 shift3 731940 jitter2 734037
+forward(inverse) worst error over the points used before any drop 4.5719 voxels; dropped above 0.1
+forward(inverse) L32_s1: counts per bin [0, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2]+ = [5960035, 166483, 78661, 14822, 3145, 615, 59, 3, 0]; share above 0.1: 6.14e-04; worst 1.3105; worst outside the fit z range 2.4291
+forward(inverse) L32_s2: counts per bin [0, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2]+ = [5961342, 166023, 78505, 14405, 3105, 585, 50, 1, 0]; share above 0.1: 6.01e-04; worst 1.0157; worst outside the fit z range 1.9977
+forward(inverse) B_s1: counts per bin [0, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2]+ = [5577732, 337603, 198669, 59064, 24099, 8606, 1032, 189, 51]; share above 0.1: 5.47e-03; worst 4.5719; worst outside the fit z range 1.8658
+forward(inverse) B_s2: counts per bin [0, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2]+ = [5570670, 338020, 201005, 59601, 24143, 8899, 1209, 200, 53]; share above 0.1: 5.56e-03; worst 4.4964; worst outside the fit z range 5.1491
+pooled A, all: L32_s1 7.07 (n 6220001, peak at +1)  L32_s2 6.89 (n 6220275, peak at +1)  B_s1 8.96 (n 6173068, peak at +1)  B_s2 8.92 (n 6169296, peak at +1)  shift3 8.98 (n 6162010, peak at -2)  jitter2 6.33 (n 6172771, peak at +2)
+pooled A, traced z range: L32_s1 7.07 (n 6220001, peak at +1)  L32_s2 6.89 (n 6220275, peak at +1)  B_s1 8.96 (n 6173068, peak at +1)  B_s2 8.92 (n 6169296, peak at +1)  shift3 8.98 (n 6162010, peak at -2)  jitter2 6.33 (n 6172771, peak at +2)
+blocks B_s1 > L32_s1, all: 43 of 48; median difference +2.27, relative +18.2%
+blocks B_s1 > L32_s1, traced z range: 43 of 48; median difference +2.27, relative +18.2%
+blocks L32_s2 > L32_s1, all: 20 of 48; median difference -0.09, relative -0.5%
+blocks L32_s2 > L32_s1, traced z range: 20 of 48; median difference -0.09, relative -0.5%
+blocks B_s2 > L32_s1, all: 44 of 48; median difference +2.16, relative +13.5%
+blocks B_s2 > L32_s1, traced z range: 44 of 48; median difference +2.16, relative +13.5%
+blocks shift3 > B_s1, all: 31 of 48; median difference +0.01, relative +0.1%
+blocks shift3 > B_s1, traced z range: 31 of 48; median difference +0.01, relative +0.1%
+blocks jitter2 > B_s1, all: 1 of 48; median difference -4.52, relative -25.9%
+blocks jitter2 > B_s1, traced z range: 1 of 48; median difference -4.52, relative -25.9%
+picture traced: winding 34 z 14400 theta 3.142 centre 4481,3775
+done

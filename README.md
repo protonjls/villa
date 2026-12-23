@@ -45,6 +45,11 @@ scroll WSM v3 was not trained on. See `wsm_v3/patch_snap/`.
 makes the fit follow the sheets better (CT contrast 8.96 / 8.92 to 11.31 / 11.92), but agreement with held-out human winding
 annotations does not improve (0.768 / 0.772 without the snap, 0.753 / 0.755 with it). See `wsm_v3/patch_snap/paris4/`.
 
+**Spacing 32 against 16 on a second scroll, 2026-12-23:** on PHercParis4 (z 14000-16000, villa defaults, where 16 is already
+the default) coarsening the lattice to 32 lowers agreement with 583 held-out human winding points from 0.768 / 0.772 to 0.755 /
+0.739 (seeds 1 / 2; mean difference 16 minus 32: 95% interval -0.003 to +0.047), and the fibre and CT measures are worse too. See
+`spacing16/paris4/`.
+
 **Setup.** The PHerc0332 spiral evaluation kit, `https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/`,
 `repro/`: the frozen fit code `s1_f327248db2c1f694` (villa branch `pherc0332-repro-s1_f327`), the M6 recipe
 (`repro/recipes/M6/s{1,2}/{Va,Vb}/overrides.json`) and its dataset arm `dataset_tta_hub1030h_trim_aircrop_m1106`.
